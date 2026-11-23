@@ -5,6 +5,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+from ..models import GAMER520_SOURCE_CATEGORY_PLAYABLE_TARGETS
 from ..normalize import extract_link_id
 
 PLATFORMS = ("PC", "Switch")
@@ -13,10 +14,11 @@ PLATFORMS = ("PC", "Switch")
 def bootstrap_state(rows: list[dict[str, str]]) -> dict[str, Any]:
     gamer520: dict[str, dict[str, object]] = {}
     for platform in PLATFORMS:
+        playable_targets = GAMER520_SOURCE_CATEGORY_PLAYABLE_TARGETS[platform]
         candidates = [
             row for row in rows
             if row.get("收录来源") == "gamer520"
-            and platform in row.get("平台", "").split("/")
+            and any(target in row.get("可玩平台", "").split("/") for target in playable_targets)
             and row.get("Gamer520帖子日期")
         ]
         if not candidates:

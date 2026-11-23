@@ -12,8 +12,17 @@ from rich.table import Table
 
 from .config import DEFAULT_CSV_PATH, DEFAULT_DOCTOR_REVIEWS_PATH, DEFAULT_SYNC_STATE_PATH
 from .csv_store import read_csv, read_raw_csv, write_csv
+from .checks import (check_duplicates as _check_duplicates, validate_rows as _validate_rows,
+                     identity_candidates, changed_identity_indices, validate_row, IDENTITY_THRESHOLD)
 from .file_lock import file_lock
-from .models import CSV_FIELDS, LEGACY_CSV_FIELDS, MODEL_FIELD_MAP, legacy_row_to_current
+from .models import (
+    CSV_FIELDS,
+    LEGACY_CSV_FIELDS,
+    PREVIOUS_CSV_FIELDS,
+    PLAYABLE_PLATFORM_VALUES,
+    legacy_row_to_current,
+    normalize_playable_platforms,
+)
 from .normalize import (
     extract_link_id,
     is_url_valid,
@@ -33,6 +42,7 @@ source_app.add_typer(gamer520_app, name="gamer520")
 app.add_typer(source_app, name="source")
 
 err_console = Console(stderr=True)
+FIELD_ALIASES = {"平台": "可玩平台"}
 
 CSV_OPT = typer.Option(
     None,
@@ -81,7 +91,7 @@ def _search_rows(
     field: Optional[str] = None,
 ) -> list[dict[str, str]]:
     q = query.lower()
-    fields = [field] if field else CSV_FIELDS
+    fields = [FIELD_ALIASES.get(field, field)] if field else CSV_FIELDS
     return [
         row for row in rows
         if any(q in row.get(f, "").lower() for f in fields)
@@ -108,68 +118,6 @@ def _latest_info(rows: list[dict[str, str]]) -> tuple[date, int, int]:
             max_id = rid
     return latest, len(rows_on_date), max_id
 
-
-def _check_duplicates(
-    rows: list[dict[str, str]],
-) -> dict[str, list[tuple[int, str, str]]]:
-    link_groups: dict[str, list[tuple[int, str, str]]] = {}
-    title_groups: dict[str, list[tuple[int, str, str]]] = {}
-    for i, row in enumerate(rows, start=2):
-        url = normalize_url(row.get("来源链接", ""))
-        if url:
-            link_groups.setdefault(url, []).append((i, row["标题"], url))
-        norm = normalize_title_key(row.get("标题", ""))
-        if norm:
-            title_groups.setdefault(norm, []).append((i, row["标题"], url))
-    dups: dict[str, list[tuple[int, str, str]]] = {}
-    link_dups = {k: v for k, v in link_groups.items() if len(v) > 1}
-    title_dups = {k: v for k, v in title_groups.items() if len(v) > 1}
-    dups["links"] = list(link_dups.values())
-    dups["titles"] = list(title_dups.values())
-    return dups
-
-
-def _validate_rows(
-    rows: list[dict[str, str]],
-    strict: bool = False,
-) -> list[str]:
-    errors: list[str] = []
-    for i, row in enumerate(rows, start=2):
-        collected_date = row.get("收录日期", "").strip()
-        source = row.get("收录来源", "").strip()
-        post_date = row.get("Gamer520帖子日期", "").strip()
-        platform = row.get("平台", "").strip()
-        score = row.get("推荐度", "").strip()
-        url = row.get("来源链接", "").strip()
-        try:
-            date.fromisoformat(collected_date)
-        except ValueError:
-            errors.append(f"Row {i}: invalid 收录日期 '{collected_date}'")
-        if source not in ("gamer520", "manual"):
-            errors.append(f"Row {i}: invalid 收录来源 '{source}'")
-        if source == "gamer520":
-            try:
-                date.fromisoformat(post_date)
-            except ValueError:
-                errors.append(f"Row {i}: invalid Gamer520帖子日期 '{post_date}'")
-            if not url:
-                errors.append(f"Row {i}: gamer520 entry has empty 来源链接")
-        if platform not in ("PC", "Switch", "PC/Switch"):
-            errors.append(f"Row {i}: invalid platform '{platform}'")
-        if score not in ("1", "2", "3", "4", "5"):
-            errors.append(f"Row {i}: invalid score '{score}'")
-        if url and not is_url_valid(url):
-            errors.append(f"Row {i}: invalid 来源链接 '{url[:60]}'")
-        if not row.get("标题", "").strip():
-            errors.append(f"Row {i}: empty title")
-    dups = _check_duplicates(rows)
-    for group in dups["links"]:
-        lines = ", ".join(str(x[0]) for x in group)
-        errors.append(f"Duplicate link (rows {lines}): {group[0][2]}")
-    for group in dups["titles"]:
-        lines = ", ".join(str(x[0]) for x in group)
-        errors.append(f"Duplicate title (rows {lines}): {group[0][1]}")
-    return errors
 
 
 def _export_rows(
@@ -221,10 +169,16 @@ def migrate(
     """Migrate the legacy Gamer520-only CSV to the personal library schema."""
     csv_path = _resolve_csv(csv_opt)
     header, raw_rows = read_raw_csv(csv_path)
+    state_path = _resolve_state(state_opt)
+    write_state_file = not state_path.exists()
     if header == CSV_FIELDS:
         rows = read_csv(csv_path)
-        state = bootstrap_state(rows)
+        state = read_state(state_path) if not write_state_file else bootstrap_state(rows)
         action = "initialize sync state"
+    elif header == PREVIOUS_CSV_FIELDS:
+        rows = read_csv(csv_path)
+        state = read_state(state_path) if not write_state_file else bootstrap_state(rows)
+        action = "rename platform field to 可玩平台"
     elif header == LEGACY_CSV_FIELDS:
         rows = [
             {
@@ -232,7 +186,7 @@ def migrate(
                 "收录来源": "gamer520",
                 "Gamer520帖子日期": str(row.get("帖子发布日期") or "").strip(),
                 "来源链接": str(row.get("链接") or "").strip(),
-                "平台": str(row.get("平台") or "").strip(),
+                "可玩平台": str(row.get("平台") or "").strip(),
                 "标题": str(row.get("标题") or "").strip(),
                 "标签": str(row.get("标签") or "").strip(),
                 "游戏判断": str(row.get("一句话描述") or "").strip(),
@@ -242,26 +196,26 @@ def migrate(
             }
             for row in raw_rows
         ]
-        state = bootstrap_state(rows)
+        state = read_state(state_path) if not write_state_file else bootstrap_state(rows)
         action = "migrate CSV and initialize sync state"
     else:
-        raise typer.BadParameter("CSV header is neither the legacy nor current game-library schema")
+        raise typer.BadParameter("CSV header is neither a supported legacy nor current game-library schema")
 
     errors = _validate_rows(rows)
     if errors:
         for error in errors:
             err_console.print(f"Migration validation error: {error}", style="red")
         raise typer.Exit(code=1)
-    state_path = _resolve_state(state_opt)
     if dry_run:
         print(f"Would {action}: {len(rows)} rows; state: {state_path}")
         raise typer.Exit()
     if not yes:
         err_console.print("Use --yes to confirm migration (preview with --dry-run first)", style="red")
         raise typer.Exit(code=1)
-    if header == LEGACY_CSV_FIELDS:
+    if header in (PREVIOUS_CSV_FIELDS, LEGACY_CSV_FIELDS):
         write_csv(csv_path, rows)
-    write_state(state_path, state)
+    if write_state_file:
+        write_state(state_path, state)
     print(f"Completed {action}: {len(rows)} rows; state: {state_path}")
 
 
@@ -299,16 +253,18 @@ def sync_advance(
 def latest(
     csv_opt: Optional[str] = CSV_OPT,
     platform: Optional[str] = typer.Option(
-        None, "--platform", help="Filter by platform: PC, Switch, or PC/Switch",
+        None, "--platform", help="Filter by playable platform: PC, Switch, Switch 2, or a combination",
     ),
     json_output: bool = typer.Option(False, "--json", help="Output as JSON"),
 ):
     rows = [row for row in read_csv(_resolve_csv(csv_opt)) if row.get("收录来源") == "gamer520"]
     if platform:
-        if platform in ("PC", "Switch"):
-            rows = [r for r in rows if platform in r.get("平台", "").split("/")]
-        else:
-            rows = [r for r in rows if r.get("平台", "") == platform]
+        if platform not in PLAYABLE_PLATFORM_VALUES:
+            err_console.print(f"Invalid playable platform '{platform}'", style="red")
+            raise typer.Exit(code=2)
+        rows = [r for r in rows if platform in r.get("可玩平台", "").split("/")] if "/" not in platform else [
+            r for r in rows if r.get("可玩平台", "") == platform
+        ]
         if not rows:
             err_console.print(f"No rows found for platform '{platform}'", style="red")
             raise typer.Exit(code=1)
@@ -322,11 +278,11 @@ def latest(
             "total_rows": total,
         }
         if platform:
-            obj["platform"] = platform
+            obj["playable_platforms"] = platform
         print(json.dumps(obj, ensure_ascii=False))
     else:
         if platform:
-            print(f"platform: {platform}")
+            print(f"playable_platforms: {platform}")
         print(f"latest_date: {d.isoformat()}")
         print(f"rows_on_latest_date: {count_on_date}")
         print(f"latest_link_id: {max_id}")
@@ -362,7 +318,7 @@ def search(
         if full:
             out_fields = CSV_FIELDS
         else:
-            out_fields = ("收录日期", "收录来源", "平台", "标题", "推荐度", "来源链接", "用户备注")
+            out_fields = ("收录日期", "收录来源", "可玩平台", "标题", "推荐度", "来源链接", "用户备注")
         out = json.dumps(
             [{k: r.get(k, "") for k in out_fields} for r in results],
             ensure_ascii=False,
@@ -376,11 +332,11 @@ def search(
         for r in results:
             if full:
                 print(
-                    f"{r['收录日期']} [{r['收录来源']}] {r['平台']} {r['标题']} | {r.get('标签','')} | {r.get('游戏判断','')} | score: {r['推荐度']} | {r.get('来源链接','')} | {r.get('用户备注','')}"
+                    f"{r['收录日期']} [{r['收录来源']}] {r['可玩平台']} {r['标题']} | {r.get('标签','')} | {r.get('游戏判断','')} | score: {r['推荐度']} | {r.get('来源链接','')} | {r.get('用户备注','')}"
                 )
             else:
                 print(
-                    f"{r['收录日期']} [{r['收录来源']}] {r['平台']} {r['标题']} (score: {r['推荐度']}) {r.get('来源链接','')}"
+                    f"{r['收录日期']} [{r['收录来源']}] {r['可玩平台']} {r['标题']} (score: {r['推荐度']}) {r.get('来源链接','')}"
                 )
 
 
@@ -464,10 +420,10 @@ def scan_updates_cmd(
         ..., "--platform", help="Source platform: PC, Switch, or all"
     ),
     max_pages: int = typer.Option(
-        10,
+        100,
         "--max-pages",
         min=1,
-        help="Safety limit for list pagination",
+        help="Safety limit per platform; scanning stops as soon as it reaches the boundary",
     ),
     candidate_limit: int = typer.Option(
         3,
@@ -546,29 +502,59 @@ def validate(
     csv_opt: Optional[str] = CSV_OPT,
     strict: bool = typer.Option(False, "--strict", help="(reserved for future strict checks)"),
     json_output: bool = typer.Option(False, "--json", help="Output as JSON"),
+    titles: list[str] = typer.Option([], "--title", help="Check these changed titles against all rows; repeatable"),
+    reviews_path: Optional[str] = typer.Option(None, "--reviews", help="Identity review ledger"),
 ):
-    csv_path = _resolve_csv(csv_opt)
+    """Validate fields/exact uniqueness; optionally verify selected identities."""
     try:
-        rows = read_csv(csv_path)
-    except ValueError as e:
-        err_console.print(f"CSV read error: {e}", style="red")
+        rows = read_csv(_resolve_csv(csv_opt))
+    except ValueError as exc:
+        err_console.print(f"CSV read error: {exc}", style="red")
         raise typer.Exit(code=1)
     errors = _validate_rows(rows, strict=strict)
+    targets = set()
+    for title in titles:
+        try:
+            line, _ = _find_unique_title_match(rows, title)
+            targets.add(line - 2)
+        except ValueError as exc:
+            errors.append(str(exc))
+    candidates = []
+    if targets:
+        candidates, _ = identity_candidates(rows, _read_doctor_reviews(reviews_path), targets=targets)
+    valid = not errors and not candidates
     if json_output:
-        obj = {
-            "valid": len(errors) == 0,
-            "total_rows": len(rows),
-            "errors": errors,
-        }
-        print(json.dumps(obj, ensure_ascii=False))
+        print(json.dumps({"valid": valid, "total_rows": len(rows), "errors": errors,
+                          "scope": "selected" if titles else "basic",
+                          "checked_titles": len(targets), "review_required": bool(candidates),
+                          "similar_title_candidates": candidates}, ensure_ascii=False))
     else:
-        if errors:
-            for e in errors:
-                err_console.print(f"  {e}", style="red")
-            err_console.print(f"\nTotal: {len(rows)} rows, {len(errors)} errors", style="red")
-            raise typer.Exit(code=1)
-        else:
+        for error in errors:
+            err_console.print(error, style="red")
+        _print_identity_errors(candidates)
+        if valid:
             print(f"All valid: {len(rows)} rows, no errors.")
+    if not valid:
+        raise typer.Exit(code=1)
+
+
+def _print_identity_errors(candidates):
+    for candidate in candidates:
+        left, right = candidate["items"]
+        decision = candidate.get("review", {}).get("decision", "unresolved")
+        err_console.print(
+            f"Identity review required ({decision}): '{left['title']}' / '{right['title']}'. "
+            "Record distinct with doctor-review, or resolve same before writing.", style="red")
+
+
+def _require_valid_changes(before, after, reviews_path):
+    targets = changed_identity_indices(before, after)
+    if not targets:
+        return
+    candidates, _ = identity_candidates(after, _read_doctor_reviews(reviews_path), targets=targets)
+    if candidates:
+        _print_identity_errors(candidates)
+        raise typer.Exit(code=1)
 
 
 @app.command("doctor")
@@ -581,14 +567,14 @@ def doctor(
         help="Doctor review ledger path",
     ),
     similarity_threshold: float = typer.Option(
-        0.82,
+        IDENTITY_THRESHOLD,
         "--similarity-threshold",
         min=0.5,
         max=1.0,
         help="Minimum score for similar-title review candidates",
     ),
 ):
-    """Check exact duplicates and report similar-title candidates for review."""
+    """Audit all historical title pairs; optional maintenance, not daily validation."""
     csv_path = _resolve_csv(csv_opt)
     try:
         rows = read_csv(csv_path)
@@ -598,7 +584,6 @@ def doctor(
 
     link_groups: dict[str, list[dict[str, str | int]]] = {}
     title_groups: dict[str, list[dict[str, str | int]]] = {}
-    indexed_items: list[tuple[dict[str, str], dict[str, str | int]]] = []
 
     for i, row in enumerate(rows, start=2):
         raw_url = row.get("来源链接", "").strip()
@@ -606,7 +591,7 @@ def doctor(
         item = {
             "row": i,
             "date": row.get("收录日期", "").strip(),
-            "platform": row.get("平台", "").strip(),
+            "playable_platforms": row.get("可玩平台", "").strip(),
             "title": row.get("标题", "").strip(),
             "score": row.get("推荐度", "").strip(),
             "url": raw_url,
@@ -617,12 +602,10 @@ def doctor(
         norm_title = normalize_title_key(row.get("标题", ""))
         if norm_title:
             title_groups.setdefault(norm_title, []).append(item)
-        indexed_items.append((row, item))
 
     link_dups = {k: v for k, v in link_groups.items() if len(v) > 1}
     title_dups = {k: v for k, v in title_groups.items() if len(v) > 1}
-    from .doctor_reviews import read_reviews, review_key
-    from .reconcile import title_similarity
+    from .doctor_reviews import read_reviews
 
     resolved_reviews_path = Path(reviews_path) if reviews_path else DEFAULT_DOCTOR_REVIEWS_PATH
     try:
@@ -631,37 +614,8 @@ def doctor(
         err_console.print(f"Doctor review error: {e}", style="red")
         raise typer.Exit(code=1)
 
-    similar_title_candidates: list[dict[str, object]] = []
-    reviewed_distinct: list[dict[str, object]] = []
-    for left_index, (left_row, left_item) in enumerate(indexed_items):
-        left_title_key = normalize_title_key(left_row.get("标题", ""))
-        left_url = normalize_url(left_row.get("来源链接", ""))
-        for right_row, right_item in indexed_items[left_index + 1:]:
-            right_title_key = normalize_title_key(right_row.get("标题", ""))
-            right_url = normalize_url(right_row.get("来源链接", ""))
-            if left_title_key == right_title_key or (left_url and left_url == right_url):
-                continue
-            score = title_similarity(
-                left_row.get("标题", ""), right_row.get("标题", "")
-            )
-            if score >= similarity_threshold:
-                candidate: dict[str, object] = {
-                    "score": round(score, 3),
-                    "items": [left_item, right_item],
-                }
-                review = reviews.get(
-                    review_key(
-                        left_row.get("标题", ""), right_row.get("标题", "")
-                    )
-                )
-                if review:
-                    candidate["review"] = review
-                if review and review["decision"] == "distinct":
-                    reviewed_distinct.append(candidate)
-                else:
-                    similar_title_candidates.append(candidate)
-    similar_title_candidates.sort(
-        key=lambda candidate: float(candidate["score"]), reverse=True
+    similar_title_candidates, reviewed_distinct = identity_candidates(
+        rows, reviews, threshold=similarity_threshold,
     )
     confirmed_same_candidates = [
         candidate
@@ -881,6 +835,7 @@ def add(
     yes: bool = typer.Option(False, "--yes", help="Confirm add"),
     json_output: bool = typer.Option(False, "--json", help="Output as JSON"),
     csv_opt: Optional[str] = CSV_OPT,
+    reviews_path: Optional[str] = typer.Option(None, "--reviews", help="Identity review ledger"),
 ):
     """Add one or more entries from JSON.
 
@@ -953,11 +908,13 @@ def add(
             )
         raise typer.Exit(code=1)
 
+    _require_valid_changes(existing, all_rows, reviews_path)
+
     if dry_run:
         msg = f"Would add {len(new_rows)} entries (no duplicates, no errors)"
         print(msg)
         for r in new_rows:
-            print(f"  + {r['收录日期']} [{r['收录来源']}] [{r['平台']}] {r['标题']} ({r.get('来源链接','')})")
+            print(f"  + {r['收录日期']} [{r['收录来源']}] [{r['可玩平台']}] {r['标题']} ({r.get('来源链接','')})")
     else:
         if not yes:
             err_console.print("Use --yes to confirm add (preview with --dry-run first)", style="red")
@@ -983,6 +940,8 @@ def _add_entry_to_row(entry: object) -> dict[str, str]:
             field: str(entry.get(field) or "").strip()
             for field in CSV_FIELDS
         }
+        if not raw["可玩平台"] and entry.get("平台"):
+            raw["可玩平台"] = str(entry.get("平台") or "").strip()
         if any(field in entry for field in LEGACY_CSV_FIELDS):
             return legacy_row_to_current({field: str(entry.get(field) or "").strip() for field in LEGACY_CSV_FIELDS})
         return raw
@@ -1001,12 +960,15 @@ def _add_entry_to_row(entry: object) -> dict[str, str]:
     if judgment is None:
         # Accept the old structured-input key while migrating callers.
         judgment = assessment.get("description")
+    playable_platforms = entry.get("playable_platforms")
+    if playable_platforms is None:
+        playable_platforms = source.get("playable_platforms", source.get("platform"))
     return {
         "收录日期": str(source.get("collected_date") or legacy_date or date.today().isoformat()).strip(),
         "收录来源": source_type,
         "Gamer520帖子日期": str(source.get("gamer520_post_date") or (legacy_date if source_type == "gamer520" else "")).strip(),
         "来源链接": str(source.get("url") or "").strip(),
-        "平台": str(source.get("platform") or "").strip(),
+        "可玩平台": normalize_playable_platforms(playable_platforms),
         "标题": str(source.get("title") or "").strip(),
         "标签": str(tags).strip(),
         "游戏判断": str(judgment or "").strip(),
@@ -1021,34 +983,10 @@ def _validate_entry(
     num: int,
     all_rows: list[dict[str, str]],
 ) -> list[str]:
-    errs: list[str] = []
-    try:
-        date.fromisoformat(row["收录日期"])
-    except (ValueError, KeyError):
-        errs.append(f"Entry #{num}: invalid 收录日期 '{row.get('收录日期', '')}'")
-    source = row.get("收录来源", "")
-    if source not in ("gamer520", "manual"):
-        errs.append(f"Entry #{num}: invalid 收录来源 '{source}'")
-    post_date = row.get("Gamer520帖子日期", "")
-    if source == "gamer520":
-        try:
-            date.fromisoformat(post_date)
-        except ValueError:
-            errs.append(f"Entry #{num}: invalid Gamer520帖子日期 '{post_date}'")
-    if row.get("平台") not in ("PC", "Switch", "PC/Switch"):
-        errs.append(f"Entry #{num}: invalid platform '{row.get('平台', '')}'")
-    score = row.get("推荐度", "")
-    if score not in ("1", "2", "3", "4", "5"):
-        errs.append(f"Entry #{num}: invalid score '{score}'")
-    if not row.get("标题", "").strip():
-        errs.append(f"Entry #{num}: empty title")
+    errs = validate_row(row, label=f"Entry #{num}")
     url = row.get("来源链接", "").strip()
-    if source == "gamer520" and not url:
-        errs.append(f"Entry #{num}: gamer520 entry requires 来源链接")
     if url:
         normalized = normalize_url(url)
-        if not is_url_valid(normalized):
-            errs.append(f"Entry #{num}: invalid 来源链接 '{url[:60]}'")
         dup = _find_duplicate_link(normalized, all_rows)
         if dup:
             errs.append(
@@ -1090,7 +1028,7 @@ def _parse_set_fields(set_fields: list[str]) -> tuple[dict[str, str], list[str]]
             errors.append(f"--set must be field=value, got '{kv}'")
             continue
         field, _, value = kv.partition("=")
-        field = field.strip()
+        field = FIELD_ALIASES.get(field.strip(), field.strip())
         if field not in CSV_FIELDS:
             errors.append(
                 f"unknown field '{field}'. Valid fields: {', '.join(CSV_FIELDS)}"
@@ -1114,8 +1052,13 @@ def _validate_update_changes(changes: dict[str, str]) -> list[str]:
             errors.append(f"Invalid Gamer520帖子日期 '{changes['Gamer520帖子日期']}'")
     if "收录来源" in changes:
         errors.append("收录来源 is immutable after entry creation")
-    if "平台" in changes and changes["平台"] not in ("PC", "Switch", "PC/Switch"):
-        errors.append(f"Invalid platform '{changes['平台']}'")
+    if "可玩平台" in changes:
+        try:
+            normalized = normalize_playable_platforms(changes["可玩平台"])
+            if normalized != changes["可玩平台"]:
+                errors.append(f"Invalid playable platform order '{changes['可玩平台']}'")
+        except ValueError:
+            errors.append(f"Invalid playable platform '{changes['可玩平台']}'")
     if "推荐度" in changes and changes["推荐度"] not in ("1", "2", "3", "4", "5"):
         errors.append(f"Invalid score '{changes['推荐度']}'")
     if "标题" in changes and not changes["标题"].strip():
@@ -1211,6 +1154,7 @@ def update(
     yes: bool = typer.Option(False, "--yes", help="Confirm update"),
     json_output: bool = typer.Option(False, "--json", help="Output as JSON"),
     csv_opt: Optional[str] = CSV_OPT,
+    reviews_path: Optional[str] = typer.Option(None, "--reviews", help="Identity review ledger"),
 ):
     """Update one or more fields of an existing entry by title.
 
@@ -1254,6 +1198,8 @@ def update(
         for e in validation_errors:
             err_console.print(f"Validation error after update: {e}", style="red")
         raise typer.Exit(code=1)
+
+    _require_valid_changes(rows, final_rows, reviews_path)
 
     if dry_run:
         if json_output:
@@ -1300,6 +1246,7 @@ def update_batch(
     yes: bool = typer.Option(False, "--yes", help="Confirm updates"),
     json_output: bool = typer.Option(False, "--json", help="Output as JSON"),
     csv_opt: Optional[str] = CSV_OPT,
+    reviews_path: Optional[str] = typer.Option(None, "--reviews", help="Identity review ledger"),
 ):
     """Apply multiple title updates in one locked CSV transaction.
 
@@ -1380,6 +1327,8 @@ def update_batch(
             err_console.print(f"Validation error after batch update: {error}", style="red")
         raise typer.Exit(code=1)
 
+    _require_valid_changes(rows, final_rows, reviews_path)
+
     if dry_run:
         if json_output:
             print(json.dumps({"would_update": changes_report}, ensure_ascii=False))
@@ -1412,7 +1361,7 @@ def export(
     date_filter: Optional[str] = typer.Option(None, "--date", help="Export entries for a specific date"),
     days: Optional[int] = typer.Option(None, "--days", help="Export entries from last N days"),
     query: Optional[str] = typer.Option(None, "--query", help="Export entries matching query"),
-    platform: Optional[str] = typer.Option(None, "--platform", help="Filter by platform (PC/Switch/PC/Switch)"),
+    platform: Optional[str] = typer.Option(None, "--platform", help="Filter by playable platform (PC, Switch, Switch 2, or combination)"),
     latest_only: bool = typer.Option(False, "--latest", help="Export only latest date entries"),
     format: str = typer.Option("jsonl", "--format", help="Output format: jsonl, csv, md"),
     full: bool = typer.Option(False, "--full", help="Include 判断理由 field"),
@@ -1439,7 +1388,12 @@ def export(
             or q in r.get("用户备注", "").lower()
         ]
     if platform:
-        rows = [r for r in rows if r.get("平台", "") == platform]
+        if platform not in PLAYABLE_PLATFORM_VALUES:
+            err_console.print(f"Invalid playable platform '{platform}'", style="red")
+            raise typer.Exit(code=2)
+        rows = [r for r in rows if platform in r.get("可玩平台", "").split("/")] if "/" not in platform else [
+            r for r in rows if r.get("可玩平台", "") == platform
+        ]
     if latest_only:
         latest_collected = max(date.fromisoformat(r["收录日期"]) for r in rows)
         rows = [r for r in rows if r.get("收录日期", "") == latest_collected.isoformat()]

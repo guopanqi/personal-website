@@ -129,3 +129,35 @@ def test_scrape_list_skips_pinned_roundup_posts(monkeypatch):
     result = scrape_list("https://www.gamer520.com/pcplay")
 
     assert [item["title"] for item in result] == ["永劫之阿比斯"]
+
+
+def test_missing_article_never_uses_other_games_as_description():
+    soup = _soup("""
+        <html><head><title>真人快打9|移植版|-Switch520</title></head>
+        <body><article><h1>真人快打9|移植版|</h1><p>获取地址</p></article>
+        <aside><p>我的世界 基岩版|官方中文|本体和全部扩展内容</p>
+        <p>另一个伊甸 起源 Another Eden Begins|官方中文|</p></aside></body></html>
+    """)
+    description = _extract_description(soup)
+    assert description == ""
+    assert _description_quality(description) == "missing"
+
+
+def test_scan_skips_standalone_trainer_but_keeps_game_with_bundled_trainer(monkeypatch):
+    soup = _soup("""
+        <article class="post"><h2 class="entry-title"><a href="https://www.gamer520.com/124938.html"
+          title="影之刃零|风灵月影|修改器|">工具</a></h2></article>
+        <article class="post"><h2 class="entry-title"><a href="https://www.gamer520.com/124939.html"
+          title="另一款游戏|官方中文|全DLC+修改器|">完整游戏</a></h2></article>
+    """)
+    monkeypatch.setattr("game_library_cli.sources.gamer520._fetch", lambda _url: soup)
+    assert [item["title"] for item in scrape_list("https://www.gamer520.com/pcplay")] == ["另一款游戏"]
+
+
+def test_scan_skips_explicit_trilogy_bundle(monkeypatch):
+    soup = _soup("""
+        <article class="post"><h2 class="entry-title"><a href="https://www.gamer520.com/125143.html"
+          title="天地劫 三部曲|移植版|">资源合集</a></h2></article>
+    """)
+    monkeypatch.setattr("game_library_cli.sources.gamer520._fetch", lambda _url: soup)
+    assert scrape_list("https://www.gamer520.com/gameswitch") == []

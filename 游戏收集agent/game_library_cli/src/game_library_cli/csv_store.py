@@ -4,7 +4,16 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-from .models import CSV_FIELDS, LEGACY_CSV_FIELDS, GameRow, csv_dict_to_row, legacy_row_to_current, row_to_csv_dict
+from .models import (
+    CSV_FIELDS,
+    LEGACY_CSV_FIELDS,
+    PREVIOUS_CSV_FIELDS,
+    GameRow,
+    csv_dict_to_row,
+    legacy_row_to_current,
+    previous_row_to_current,
+    row_to_csv_dict,
+)
 
 
 def read_csv(path: str | Path) -> list[dict[str, str]]:
@@ -14,13 +23,16 @@ def read_csv(path: str | Path) -> list[dict[str, str]]:
         if not csv_fields:
             raise ValueError("CSV file is empty or has no header")
         legacy = list(csv_fields) == LEGACY_CSV_FIELDS
-        if not legacy:
+        previous = list(csv_fields) == PREVIOUS_CSV_FIELDS
+        if not legacy and not previous:
             check_header(csv_fields)
         rows: list[dict[str, str]] = []
         for i, row in enumerate(reader, start=2):
             clean = {k: v for k, v in row.items() if k is not None}
             if legacy:
                 clean = legacy_row_to_current(clean)
+            elif previous:
+                clean = previous_row_to_current(clean)
             for f in CSV_FIELDS:
                 if f not in clean:
                     if f == "用户备注":
@@ -58,6 +70,8 @@ def write_csv(path: str | Path, rows: list[dict[str, str]]) -> None:
             for row in rows:
                 if set(row).issuperset(LEGACY_CSV_FIELDS):
                     row = legacy_row_to_current(row)
+                elif set(row).issuperset(PREVIOUS_CSV_FIELDS):
+                    row = previous_row_to_current(row)
                 writer.writerow({field: row.get(field, "") for field in CSV_FIELDS})
         os.replace(tmp.name, path)
     except Exception:

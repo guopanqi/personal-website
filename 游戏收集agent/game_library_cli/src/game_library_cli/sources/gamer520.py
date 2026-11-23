@@ -48,8 +48,13 @@ _NON_GAME_ARTICLE_CLASSES = {"category-shen"}
 # Resource bundles are discovery posts, not standalone games.  Keep them out
 # of the source boundary so an omitted bundle cannot reappear on every scan.
 _NON_GAME_TITLE_PATTERN = re.compile(
-    r"(?:\d+\s*部)?\s*(?:合集|合辑|汇总贴|资源汇总)\s*$"
+    r"(?:\d+\s*部)?\s*(?:合集|合辑|汇总贴|资源汇总|三部曲)\s*$"
 )
+
+
+# A standalone trainer post has its own pipe-delimited resource type. A full
+# game package saying "全DLC+修改器" is still a game candidate, so match whole fields.
+_TOOL_ONLY_TITLE_PATTERN = re.compile(r"\|\s*(?:修改器|Trainer)\s*(?:\||$)", re.I)
 
 
 def parse_site_title(raw_title: str) -> str:
@@ -103,6 +108,7 @@ def scrape_list(url: str) -> list[dict]:
         if (
             not title
             or _NON_GAME_TITLE_PATTERN.search(title)
+            or _TOOL_ONLY_TITLE_PATTERN.search(raw_title)
             or not re.search(r"/\d{4,}\.html$", href)
         ):
             continue
@@ -218,13 +224,10 @@ def _extract_description(soup: BeautifulSoup) -> str:
             if _is_meaningful_description(text):
                 return text
 
-    # Fallback: meaningful lines from full text
-    lines = [
-        _clean_description_text(line)
-        for line in soup.get_text(separator="\n").split("\n")
-    ]
-    good = [line for line in lines if _is_meaningful_description(line)]
-    return " ".join(good[:4])
+    # A missing article description is missing evidence. Whole-page text also
+    # contains the document title, navigation and recommendations for other games;
+    # promoting those lines to a description can falsely mark it sufficient.
+    return ""
 
 
 def _clean_description_text(text: str) -> str:

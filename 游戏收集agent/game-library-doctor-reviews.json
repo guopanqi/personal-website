@@ -3,6 +3,28 @@
   "reviews": [
     {
       "normalized_titles": [
+        "15日僵尸幸存者",
+        "又一个僵尸幸存者"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.236905+00:00",
+      "title_a": "15日僵尸幸存者",
+      "title_b": "又一个僵尸幸存者"
+    },
+    {
+      "normalized_titles": [
+        "15日僵尸幸存者",
+        "终点站僵尸幸存者"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.347080+00:00",
+      "title_a": "15日僵尸幸存者",
+      "title_b": "终点站 僵尸幸存者"
+    },
+    {
+      "normalized_titles": [
         "cataloop",
         "lootloop"
       ],
@@ -91,6 +113,17 @@
     },
     {
       "normalized_titles": [
+        "eaufc终极格斗冠军赛4",
+        "终极格斗冠军赛3ufc3"
+      ],
+      "decision": "distinct",
+      "reason": "候选是EA SPORTS UFC 4，库内是UFC 3，两款不同编号的独立格斗游戏。",
+      "reviewed_at": "2026-10-27T23:14:38.448083+00:00",
+      "title_a": "EA UFC 终极格斗冠军赛4",
+      "title_b": "终极格斗冠军赛3 UFC 3"
+    },
+    {
+      "normalized_titles": [
         "esportsmanager2026",
         "城市巴士模拟器2026"
       ],
@@ -99,6 +132,17 @@
       "reviewed_at": "2026-07-16T11:05:40.467764+00:00",
       "title_a": "城市巴士模拟器 2026",
       "title_b": "Esports Manager 2026"
+    },
+    {
+      "normalized_titles": [
+        "esportsmanager2026",
+        "星际火狐starfox2026"
+      ],
+      "decision": "distinct",
+      "reason": "Esports Manager 2026是电竞俱乐部经营模拟；Star Fox（2026）是轨道射击游戏，类型与系列均不同。",
+      "reviewed_at": "2026-11-23T06:34:03.267183+00:00",
+      "title_a": "Esports Manager 2026",
+      "title_b": "星际火狐 Star Fox (2026)"
     },
     {
       "normalized_titles": [
@@ -143,6 +187,28 @@
       "reviewed_at": "2026-08-28T13:15:31.610550+00:00",
       "title_a": "NBA 2K27 巅峰版",
       "title_b": "NBA 2K26"
+    },
+    {
+      "normalized_titles": [
+        "onepiece海洋盛宴",
+        "海贼王海洋盛宴onepiecegrandgourmet"
+      ],
+      "decision": "same",
+      "reason": "两条记录对应同一款 ONE PIECE: Grand Gourmet。",
+      "reviewed_at": "2026-10-26T02:00:10.357389+00:00",
+      "title_a": "ONE PIECE 海洋盛宴",
+      "title_b": "海贼王海洋盛宴 ONE PIECE: Grand Gourmet"
+    },
+    {
+      "normalized_titles": [
+        "pokémonpokopia",
+        "宝可梦pokopia"
+      ],
+      "decision": "same",
+      "reason": "任天堂官方资料和独立评测确认Pokopia即宝可梦Pokopia；库内已有manual条目，保留该条评分、判断与备注，不重复新增。",
+      "reviewed_at": "2026-11-09T00:52:26.177387+00:00",
+      "title_a": "宝可梦Pokopia",
+      "title_b": "Pokémon Pokopia"
     },
     {
       "normalized_titles": [
@@ -212,6 +278,17 @@
     },
     {
       "normalized_titles": [
+        "tearscape",
+        "泪之境tearscape"
+      ],
+      "decision": "same",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:11.419002+00:00",
+      "title_a": "泪之境 Tearscape",
+      "title_b": "Tearscape"
+    },
+    {
+      "normalized_titles": [
         "一统江湖",
         "下一站江湖ⅱthenextjianghuii"
       ],
@@ -231,6 +308,28 @@
       "reviewed_at": "2026-10-20T00:51:24.101171+00:00",
       "title_a": "万古仙途",
       "title_b": "万里仙途"
+    },
+    {
+      "normalized_titles": [
+        "三国幸存者",
+        "三国群雄幸存者"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:11.178130+00:00",
+      "title_a": "三国群雄 幸存者",
+      "title_b": "三国幸存者"
+    },
+    {
+      "normalized_titles": [
+        "三国幸存者",
+        "三国群雄幸存者threekingdomssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "历史复核确认是不同游戏；英文名、商店记录与玩法来源不同。",
+      "reviewed_at": "2026-11-23T07:55:51.150202+00:00",
+      "title_a": "三国群雄：幸存者 Three Kingdoms Survivors",
+      "title_b": "三国幸存者"
     },
     {
       "normalized_titles": [
@@ -421,6 +520,28 @@
     },
     {
       "normalized_titles": [
+        "三国志进击threekingdomsmarch",
+        "三国重塑threekingdomsreimagined"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:33.475125+00:00",
+      "title_a": "三国志 进击 Three Kingdoms March",
+      "title_b": "三国重塑 Three Kingdoms Reimagined"
+    },
+    {
+      "normalized_titles": [
+        "三国群英传7",
+        "三国群英传8"
+      ],
+      "decision": "distinct",
+      "reason": "系列正统续作，作品编号、战役与系统不同，不是同一游戏。",
+      "reviewed_at": "2026-11-11T09:21:37.585801+00:00",
+      "title_a": "三国群英传8",
+      "title_b": "三国群英传7"
+    },
+    {
+      "normalized_titles": [
         "东京女武神",
         "东京女武神tokyovalkyries"
       ],
@@ -444,12 +565,34 @@
     {
       "normalized_titles": [
         "丰收之月特拉底亚回声harvestmoonechoesofteradea",
+        "丰收之月特拉迪亚回声"
+      ],
+      "decision": "same",
+      "reason": "官方英文名 Harvest Moon: Echoes of Teradea 相同，中文音译差异为同一作品。",
+      "reviewed_at": "2026-11-02T02:16:30.383101+00:00",
+      "title_a": "丰收之月 特拉迪亚回声",
+      "title_b": "丰收之月 特拉底亚回声 Harvest Moon: Echoes of Teradea"
+    },
+    {
+      "normalized_titles": [
+        "丰收之月特拉底亚回声harvestmoonechoesofteradea",
         "丰收之月特拉迪亚回声harvestmoon"
       ],
       "decision": "same",
       "reason": "同一 Harvest Moon: Echoes of Teradea，仅来源标题省略英文副标题且中文译名略异；平台已收录为 PC/Switch。",
       "reviewed_at": "2026-10-18T06:28:47.693757+00:00",
       "title_a": "丰收之月 特拉迪亚回声 Harvest Moon",
+      "title_b": "丰收之月 特拉底亚回声 Harvest Moon: Echoes of Teradea"
+    },
+    {
+      "normalized_titles": [
+        "丰收之月特拉底亚回声harvestmoonechoesofteradea",
+        "丰收之月特拉迪亚回声harvestmoonechoesofteradea"
+      ],
+      "decision": "same",
+      "reason": "官方英文名 Harvest Moon: Echoes of Teradea 相同，中文音译差异为同一作品。",
+      "reviewed_at": "2026-11-02T02:16:34.926246+00:00",
+      "title_a": "丰收之月 特拉迪亚回声 Harvest Moon Echoes of Teradea",
       "title_b": "丰收之月 特拉底亚回声 Harvest Moon: Echoes of Teradea"
     },
     {
@@ -498,6 +641,83 @@
     },
     {
       "normalized_titles": [
+        "仙剑奇侠传2",
+        "仙剑奇侠传3"
+      ],
+      "decision": "distinct",
+      "reason": "候选《仙剑奇侠传2》与第三代是不同正传作品；来源详情对应二代。",
+      "reviewed_at": "2026-10-23T09:50:35.655405+00:00",
+      "title_a": "仙剑奇侠传2",
+      "title_b": "仙剑奇侠传3"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传2",
+        "仙剑奇侠传二"
+      ],
+      "decision": "same",
+      "reason": "数字与中文数字是同一款《仙剑奇侠传二》，应合并 Switch 平台到已有 PC 记录。",
+      "reviewed_at": "2026-10-23T09:46:16.796515+00:00",
+      "title_a": "仙剑奇侠传2",
+      "title_b": "仙剑奇侠传二"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传2",
+        "仙剑奇侠传四"
+      ],
+      "decision": "distinct",
+      "reason": "候选《仙剑奇侠传2》与第四代是不同正传作品；来源详情对应二代。",
+      "reviewed_at": "2026-10-23T09:50:35.455364+00:00",
+      "title_a": "仙剑奇侠传2",
+      "title_b": "仙剑奇侠传四"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传2",
+        "新仙剑奇侠传chinesepaladin1remake"
+      ],
+      "decision": "distinct",
+      "reason": "《仙剑奇侠传2》是二代正传；新仙剑奇侠传为初代更新版，作品身份不同。",
+      "reviewed_at": "2026-10-23T09:51:25.627269+00:00",
+      "title_a": "仙剑奇侠传2",
+      "title_b": "新仙剑奇侠传 Chinese Paladin 1 Remake"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传3",
+        "仙剑奇侠传3外传·问情篇"
+      ],
+      "decision": "distinct",
+      "reason": "《问情篇》是仙剑三独立外传作品，剧情角色与系统不同于《仙剑奇侠传三》本篇。",
+      "reviewed_at": "2026-10-27T23:14:39.249204+00:00",
+      "title_a": "仙剑奇侠传3 外传·问情篇",
+      "title_b": "仙剑奇侠传3"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传3",
+        "仙剑奇侠传5"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:11.773484+00:00",
+      "title_a": "仙剑奇侠传5",
+      "title_b": "仙剑奇侠传3"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传3",
+        "仙剑奇侠传5前传"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:08.892129+00:00",
+      "title_a": "仙剑奇侠传5 前传",
+      "title_b": "仙剑奇侠传3"
+    },
+    {
+      "normalized_titles": [
         "仙剑奇侠传3",
         "仙剑奇侠传二"
       ],
@@ -520,6 +740,83 @@
     },
     {
       "normalized_titles": [
+        "仙剑奇侠传3",
+        "新仙剑奇侠传"
+      ],
+      "decision": "distinct",
+      "reason": "《新仙剑奇侠传》对应初代，与第三代是不同作品。",
+      "reviewed_at": "2026-10-23T09:46:19.847149+00:00",
+      "title_a": "新仙剑奇侠传",
+      "title_b": "仙剑奇侠传3"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传3外传·问情篇",
+        "仙剑奇侠传三外传·问情篇"
+      ],
+      "decision": "same",
+      "reason": "两个标题均指《仙剑奇侠传三外传·问情篇》，规范标题字形略有差异。",
+      "reviewed_at": "2026-10-27T23:14:39.110648+00:00",
+      "title_a": "仙剑奇侠传3 外传·问情篇",
+      "title_b": "仙剑奇侠传三外传·问情篇"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传4",
+        "仙剑奇侠传四"
+      ],
+      "decision": "same",
+      "reason": "阿拉伯数字与中文数字标题指向同一代《仙剑奇侠传四》，本候选为其 Switch 移植版。",
+      "reviewed_at": "2026-10-26T02:00:10.636293+00:00",
+      "title_a": "仙剑奇侠传4",
+      "title_b": "仙剑奇侠传四"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传5",
+        "仙剑奇侠传二"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:11.973275+00:00",
+      "title_a": "仙剑奇侠传5",
+      "title_b": "仙剑奇侠传二"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传5",
+        "仙剑奇侠传四"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:11.567678+00:00",
+      "title_a": "仙剑奇侠传5",
+      "title_b": "仙剑奇侠传四"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传5前传",
+        "仙剑奇侠传二"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.022931+00:00",
+      "title_a": "仙剑奇侠传5 前传",
+      "title_b": "仙剑奇侠传二"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传5前传",
+        "仙剑奇侠传四"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:08.790758+00:00",
+      "title_a": "仙剑奇侠传5 前传",
+      "title_b": "仙剑奇侠传四"
+    },
+    {
+      "normalized_titles": [
         "仙剑奇侠传二",
         "仙剑奇侠传四"
       ],
@@ -528,6 +825,28 @@
       "reviewed_at": "2026-10-14T06:41:22.532110+00:00",
       "title_a": "仙剑奇侠传四",
       "title_b": "仙剑奇侠传二"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传二",
+        "新仙剑奇侠传"
+      ],
+      "decision": "distinct",
+      "reason": "《新仙剑奇侠传》对应初代，与第二代是不同作品。",
+      "reviewed_at": "2026-10-23T09:46:20.262769+00:00",
+      "title_a": "新仙剑奇侠传",
+      "title_b": "仙剑奇侠传二"
+    },
+    {
+      "normalized_titles": [
+        "仙剑奇侠传四",
+        "新仙剑奇侠传"
+      ],
+      "decision": "distinct",
+      "reason": "《新仙剑奇侠传》是初代更新版，与第四代是不同作品。",
+      "reviewed_at": "2026-10-23T09:46:19.413813+00:00",
+      "title_a": "新仙剑奇侠传",
+      "title_b": "仙剑奇侠传四"
     },
     {
       "normalized_titles": [
@@ -542,6 +861,17 @@
     },
     {
       "normalized_titles": [
+        "但丁地狱dante’sinferno",
+        "但丁的地狱"
+      ],
+      "decision": "same",
+      "reason": "详情和作品标识确认是同一款游戏的版本或平台条目，保留原库判断。",
+      "reviewed_at": "2026-11-09T00:44:35.102531+00:00",
+      "title_a": "但丁的地狱",
+      "title_b": "但丁地狱 Dante’s Inferno"
+    },
+    {
+      "normalized_titles": [
         "余火守护者emberward",
         "永恒守护者everwarde"
       ],
@@ -550,6 +880,39 @@
       "reviewed_at": "2026-08-28T13:17:35.987025+00:00",
       "title_a": "永恒守护者 Everwarde",
       "title_b": "余火守护者 Emberward"
+    },
+    {
+      "normalized_titles": [
+        "使命召唤1",
+        "使命召唤10幽灵终极版"
+      ],
+      "decision": "distinct",
+      "reason": "首作Call of Duty与Call of Duty: Ghosts为不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:33.422822+00:00",
+      "title_a": "使命召唤1",
+      "title_b": "使命召唤10 幽灵 终极版"
+    },
+    {
+      "normalized_titles": [
+        "使命召唤1",
+        "使命召唤13无限战争"
+      ],
+      "decision": "distinct",
+      "reason": "首作Call of Duty与Call of Duty: Infinite Warfare为不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:33.063691+00:00",
+      "title_a": "使命召唤1",
+      "title_b": "使命召唤13 无限战争"
+    },
+    {
+      "normalized_titles": [
+        "使命召唤1",
+        "使命召唤14二战"
+      ],
+      "decision": "distinct",
+      "reason": "首作Call of Duty与Call of Duty: WWII为不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:32.727077+00:00",
+      "title_a": "使命召唤1",
+      "title_b": "使命召唤14 二战"
     },
     {
       "normalized_titles": [
@@ -587,6 +950,17 @@
     {
       "normalized_titles": [
         "使命召唤4",
+        "使命召唤9"
+      ],
+      "decision": "distinct",
+      "reason": "《使命召唤9》为黑色行动II，和《使命召唤4》是不同系列编号作品。",
+      "reviewed_at": "2026-10-23T09:50:35.874098+00:00",
+      "title_a": "使命召唤9",
+      "title_b": "使命召唤4"
+    },
+    {
+      "normalized_titles": [
+        "使命召唤4",
         "使命召唤®现代战争®4"
       ],
       "decision": "distinct",
@@ -594,6 +968,72 @@
       "reviewed_at": "2026-10-18T06:27:25.133504+00:00",
       "title_a": "使命召唤4",
       "title_b": "使命召唤® 现代战争®4"
+    },
+    {
+      "normalized_titles": [
+        "使命召唤9",
+        "使命召唤9黑色行动2"
+      ],
+      "decision": "same",
+      "reason": "《使命召唤9》即《使命召唤：黑色行动II》，与库内 PC 记录同作，应合并平台。",
+      "reviewed_at": "2026-10-23T09:46:18.545346+00:00",
+      "title_a": "使命召唤9",
+      "title_b": "使命召唤9 黑色行动2"
+    },
+    {
+      "normalized_titles": [
+        "使命召唤9黑色行动2",
+        "使命召唤®黑色行动®7"
+      ],
+      "decision": "distinct",
+      "reason": "黑色行动7与黑色行动2是编号不同的独立系列作品。",
+      "reviewed_at": "2026-10-26T02:00:09.961085+00:00",
+      "title_a": "使命召唤®黑色行动®7",
+      "title_b": "使命召唤9 黑色行动2"
+    },
+    {
+      "normalized_titles": [
+        "侠盗猎车手gta4",
+        "侠盗猎车手v增强版"
+      ],
+      "decision": "distinct",
+      "reason": "Grand Theft Auto IV 与 Grand Theft Auto V 是不同编号作品。",
+      "reviewed_at": "2026-10-23T09:46:19.004527+00:00",
+      "title_a": "侠盗猎车手 GTA4",
+      "title_b": "侠盗猎车手V 增强版"
+    },
+    {
+      "normalized_titles": [
+        "便利店幸存者minimartsurvivors",
+        "审判幸存者trialssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "不同英文名与作品设定，均使用幸存者类型词。",
+      "reviewed_at": "2026-11-11T09:21:38.838203+00:00",
+      "title_a": "便利店幸存者 Mini Mart Survivors",
+      "title_b": "审判幸存者 Trials Survivors"
+    },
+    {
+      "normalized_titles": [
+        "便利店幸存者minimartsurvivors",
+        "狡猾的幸存者craftysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "不同英文名与作品设定，均使用幸存者类型词。",
+      "reviewed_at": "2026-11-11T09:21:38.956820+00:00",
+      "title_a": "便利店幸存者 Mini Mart Survivors",
+      "title_b": "狡猾的幸存者 Crafty Survivors"
+    },
+    {
+      "normalized_titles": [
+        "便利店幸存者minimartsurvivors",
+        "遗迹之门幸存者ruinsgatesurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "便利店题材叙事幸存者游戏与遗迹之门为不同作品。",
+      "reviewed_at": "2026-11-11T09:21:38.721058+00:00",
+      "title_a": "便利店幸存者 Mini Mart Survivors",
+      "title_b": "遗迹之门 幸存者 RuiNsGate Survivors"
     },
     {
       "normalized_titles": [
@@ -608,6 +1048,28 @@
     },
     {
       "normalized_titles": [
+        "修仙模拟器",
+        "天道绘卷修仙地图模拟器"
+      ],
+      "decision": "distinct",
+      "reason": "两款独立作品；前者模拟修士与宗门世界并由玩家干预，后者为另一款修仙模拟器，名称共享题材词。",
+      "reviewed_at": "2026-11-02T02:16:29.045478+00:00",
+      "title_a": "天道绘卷 修仙地图模拟器",
+      "title_b": "修仙模拟器"
+    },
+    {
+      "normalized_titles": [
+        "像素人生topixelia",
+        "像素打工人"
+      ],
+      "decision": "distinct",
+      "reason": "像素打工人是工作生活模拟，To Pixelia是另一款像素生活模拟游戏；名称与具体作品不同。",
+      "reviewed_at": "2026-11-13T04:53:51.949856+00:00",
+      "title_a": "像素打工人",
+      "title_b": "像素人生 To Pixelia"
+    },
+    {
+      "normalized_titles": [
         "光与影33号远征队",
         "光与影33号远征队国语配音版"
       ],
@@ -616,6 +1078,17 @@
       "reviewed_at": "2026-10-14T06:41:23.265016+00:00",
       "title_a": "光与影 33号远征队 国语配音版",
       "title_b": "光与影 33号远征队"
+    },
+    {
+      "normalized_titles": [
+        "光环战役进化",
+        "光环战斗进化"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:35.477085+00:00",
+      "title_a": "光环 战斗进化",
+      "title_b": "光环 战役进化"
     },
     {
       "normalized_titles": [
@@ -638,6 +1111,17 @@
       "reviewed_at": "2026-07-30T23:53:50.753304+00:00",
       "title_a": "兔兔秘密花园2 BUNNY GARDEN 2",
       "title_b": "兔兔秘密花园2"
+    },
+    {
+      "normalized_titles": [
+        "全面战争三国",
+        "全面战争神话"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:33.722394+00:00",
+      "title_a": "全面战争 神话",
+      "title_b": "全面战争 三国"
     },
     {
       "normalized_titles": [
@@ -718,6 +1202,17 @@
     },
     {
       "normalized_titles": [
+        "厨师骑士chefknight",
+        "逐步骑士increknight"
+      ],
+      "decision": "distinct",
+      "reason": "IncreKnight为短篇增量屠龙游戏，与厨师题材骑士游戏不是同一作品。",
+      "reviewed_at": "2026-11-11T09:21:37.807195+00:00",
+      "title_a": "逐步骑士 IncreKnight",
+      "title_b": "厨师骑士（Chef Knight）"
+    },
+    {
+      "normalized_titles": [
         "又一个僵尸塔防hd",
         "又一个僵尸幸存者"
       ],
@@ -784,6 +1279,17 @@
     },
     {
       "normalized_titles": [
+        "吉他英雄3xbox360移植版",
+        "英雄无敌3移植版"
+      ],
+      "decision": "distinct",
+      "reason": "Guitar Hero III 是音乐节奏游戏，Heroes of Might and Magic III 是策略游戏。",
+      "reviewed_at": "2026-10-23T09:46:17.236051+00:00",
+      "title_a": "吉他英雄3 xbox360移植版",
+      "title_b": "英雄无敌3 移植版"
+    },
+    {
+      "normalized_titles": [
         "吸血鬼幸存者",
         "吸血鬼爬行者"
       ],
@@ -839,6 +1345,17 @@
     },
     {
       "normalized_titles": [
+        "命令与征服红色警戒2尤里的复仇command&conquerredalert2–yuri'srevenge",
+        "红色警戒2"
+      ],
+      "decision": "same",
+      "reason": "库内旧来源明确同时覆盖《红色警戒2》本体及《尤里的复仇》资料片；本批候选详情对应《红色警戒2》本体，因此底层本体已收录。候选移植包是否包含资料片未确认，不作此主张。",
+      "reviewed_at": "2026-11-02T02:17:32.760130+00:00",
+      "title_a": "红色警戒2",
+      "title_b": "命令与征服：红色警戒2 尤里的复仇 Command & Conquer: Red Alert 2 – Yuri's Revenge"
+    },
+    {
+      "normalized_titles": [
         "命令与征服红色警戒3",
         "命令与征服红色警戒3起义"
       ],
@@ -872,6 +1389,17 @@
     },
     {
       "normalized_titles": [
+        "咚奇刚蕉力全开",
+        "咚奇刚蕉力全开donkeykongbananza"
+      ],
+      "decision": "same",
+      "reason": "详情和链接指向已有的 Donkey Kong Bananza，同一款游戏",
+      "reviewed_at": "2026-11-12T13:57:47.068886+00:00",
+      "title_a": "咚奇刚 蕉力全开",
+      "title_b": "咚奇刚 蕉力全开 Donkey Kong Bananza"
+    },
+    {
+      "normalized_titles": [
         "喵斯快跑",
         "喵斯快跑musedash"
       ],
@@ -880,6 +1408,17 @@
       "reviewed_at": "2026-08-29T11:06:17.087504+00:00",
       "title_a": "喵斯快跑",
       "title_b": "喵斯快跑 MUSE DASH"
+    },
+    {
+      "normalized_titles": [
+        "四叶草深渊cloverpit",
+        "四叶草的花语cloverreset"
+      ],
+      "decision": "distinct",
+      "reason": "候选对应老虎机债务肉鸽CloverPit；库内Clover Reset是不同作品，英文名和玩法均不相同。",
+      "reviewed_at": "2026-10-27T23:14:39.391557+00:00",
+      "title_a": "四叶草深渊 CloverPit",
+      "title_b": "四叶草的花语 Clover Reset"
     },
     {
       "normalized_titles": [
@@ -935,6 +1474,17 @@
       "reviewed_at": "2026-08-15T10:00:25.093414+00:00",
       "title_a": "矮人军团自走棋",
       "title_b": "团本自走棋"
+    },
+    {
+      "normalized_titles": [
+        "土豆兄弟",
+        "土豆兄弟brotato"
+      ],
+      "decision": "same",
+      "reason": "详情和作品标识确认是同一款游戏的版本或平台条目，保留原库判断。",
+      "reviewed_at": "2026-11-09T00:44:33.844320+00:00",
+      "title_a": "土豆兄弟",
+      "title_b": "土豆兄弟 Brotato"
     },
     {
       "normalized_titles": [
@@ -1037,6 +1587,50 @@
     },
     {
       "normalized_titles": [
+        "地穴幸存者cryptsurvivor",
+        "宠物幸存者petssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "Crypt Survivor 为五层地穴动作 Roguelite，与 Pets Survivors 是不同独立游戏。",
+      "reviewed_at": "2026-10-23T09:46:15.068520+00:00",
+      "title_a": "地穴幸存者 Crypt Survivor",
+      "title_b": "宠物幸存者 Pets Survivors"
+    },
+    {
+      "normalized_titles": [
+        "地穴幸存者cryptsurvivor",
+        "星域幸存者eonsurvivor"
+      ],
+      "decision": "distinct",
+      "reason": "Crypt Survivor 与 EON Survivor 是不同独立游戏，英文名和玩法不一致。",
+      "reviewed_at": "2026-10-23T09:46:15.504505+00:00",
+      "title_a": "地穴幸存者 Crypt Survivor",
+      "title_b": "星域幸存者 EON Survivor"
+    },
+    {
+      "normalized_titles": [
+        "地穴幸存者cryptsurvivor",
+        "炼狱幸存者purgatorysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "Crypt Survivor 与 Purgatory Survivors 是不同独立游戏，英文名和玩法不一致。",
+      "reviewed_at": "2026-10-23T09:46:15.942793+00:00",
+      "title_a": "地穴幸存者 Crypt Survivor",
+      "title_b": "炼狱幸存者 Purgatory Survivors"
+    },
+    {
+      "normalized_titles": [
+        "地穴幸存者cryptsurvivor",
+        "狡猾的幸存者craftysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:34.334506+00:00",
+      "title_a": "狡猾的幸存者 Crafty Survivors",
+      "title_b": "地穴幸存者 Crypt Survivor"
+    },
+    {
+      "normalized_titles": [
         "塔防山贼模拟器",
         "消防模拟器flashinglights"
       ],
@@ -1045,6 +1639,127 @@
       "reviewed_at": "2026-10-14T06:41:22.123698+00:00",
       "title_a": "塔防山贼模拟器",
       "title_b": "消防模拟器（Flashing Lights）"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说天空之剑",
+        "塞尔达传说时之笛重制版thelegendofzeldaocarinaoftime"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:48.696047+00:00",
+      "title_a": "塞尔达传说 时之笛重制版 The Legend of Zelda: Ocarina of Time",
+      "title_b": "塞尔达传说 天空之剑"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说天空之剑",
+        "塞尔达传说旷野之息thelegendofzeldabreathofthewild"
+      ],
+      "decision": "distinct",
+      "reason": "Skyward Sword与Breath of the Wild为系列不同作品，玩法结构与剧情均不同。",
+      "reviewed_at": "2026-11-02T02:16:32.419671+00:00",
+      "title_a": "塞尔达传说 天空之剑",
+      "title_b": "塞尔达传说 旷野之息 The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说天空之剑",
+        "塞尔达传说王国之泪"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:33.231251+00:00",
+      "title_a": "塞尔达传说 王国之泪",
+      "title_b": "塞尔达传说 天空之剑"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说天空之剑",
+        "塞尔达传说王国之泪thelegendofzeldatearsofthekingdom"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:48.447053+00:00",
+      "title_a": "塞尔达传说 王国之泪 The Legend of Zelda: Tears of the Kingdom",
+      "title_b": "塞尔达传说 天空之剑"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说时之笛重制版thelegendofzeldaocarinaoftime",
+        "塞尔达传说旷野之息thelegendofzeldabreathofthewild"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:48.820606+00:00",
+      "title_a": "塞尔达传说 时之笛重制版 The Legend of Zelda: Ocarina of Time",
+      "title_b": "塞尔达传说 旷野之息 The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说时之笛重制版thelegendofzeldaocarinaoftime",
+        "塞尔达传说王国之泪thelegendofzeldatearsofthekingdom"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:49.067271+00:00",
+      "title_a": "塞尔达传说 时之笛重制版 The Legend of Zelda: Ocarina of Time",
+      "title_b": "塞尔达传说 王国之泪 The Legend of Zelda: Tears of the Kingdom"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说时之笛重制版thelegendofzeldaocarinaoftime",
+        "塞尔达传说织梦岛thelegendofzeldalink'sawakening"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:48.945032+00:00",
+      "title_a": "塞尔达传说 时之笛重制版 The Legend of Zelda: Ocarina of Time",
+      "title_b": "塞尔达传说 织梦岛 The Legend of Zelda: Link's Awakening"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说时之笛重制版thelegendofzeldaocarinaoftime",
+        "塞尔达时之笛重制版"
+      ],
+      "decision": "same",
+      "reason": "描述与官方产品信息均指向同一款《塞尔达传说 时之笛》重制版；已有条目覆盖该游戏。",
+      "reviewed_at": "2026-11-11T09:21:38.251850+00:00",
+      "title_a": "塞尔达 时之笛 重制版",
+      "title_b": "塞尔达传说 时之笛重制版 The Legend of Zelda: Ocarina of Time"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说旷野之息thelegendofzeldabreathofthewild",
+        "塞尔达传说王国之泪"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:33.354990+00:00",
+      "title_a": "塞尔达传说 王国之泪",
+      "title_b": "塞尔达传说 旷野之息 The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说旷野之息thelegendofzeldabreathofthewild",
+        "塞尔达传说王国之泪thelegendofzeldatearsofthekingdom"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:48.572524+00:00",
+      "title_a": "塞尔达传说 王国之泪 The Legend of Zelda: Tears of the Kingdom",
+      "title_b": "塞尔达传说 旷野之息 The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "normalized_titles": [
+        "多洛可小镇",
+        "洛克小镇"
+      ],
+      "decision": "distinct",
+      "reason": "候选为港口城市商业经营模拟，与多洛可小镇不是同一作品。",
+      "reviewed_at": "2026-10-23T09:46:16.380750+00:00",
+      "title_a": "洛克小镇",
+      "title_b": "多洛可小镇"
     },
     {
       "normalized_titles": [
@@ -1081,6 +1796,39 @@
     },
     {
       "normalized_titles": [
+        "天降灾异幸存者terraclysmsurvivors",
+        "宠物幸存者petssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "两款独立幸存者类游戏，名称共享 Survivors 类型词，开发与游戏内容不同。",
+      "reviewed_at": "2026-11-02T02:16:30.150470+00:00",
+      "title_a": "天降灾异 幸存者 Terraclysm Survivors",
+      "title_b": "宠物幸存者 Pets Survivors"
+    },
+    {
+      "normalized_titles": [
+        "天降灾异幸存者terraclysmsurvivors",
+        "审判幸存者trialssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "两款独立幸存者类游戏，名称共享 Survivors 类型词，开发与游戏内容不同。",
+      "reviewed_at": "2026-11-02T02:16:29.905499+00:00",
+      "title_a": "天降灾异 幸存者 Terraclysm Survivors",
+      "title_b": "审判幸存者 Trials Survivors"
+    },
+    {
+      "normalized_titles": [
+        "天降灾异幸存者terraclysmsurvivors",
+        "狡猾的幸存者craftysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "名称中的幸存者仅为类型描述；作品开发者与核心玩法均不同。",
+      "reviewed_at": "2026-11-09T00:47:23.123894+00:00",
+      "title_a": "狡猾的幸存者 Crafty Survivors",
+      "title_b": "天降灾异 幸存者 Terraclysm Survivors"
+    },
+    {
+      "normalized_titles": [
         "奇迹之星wanderstars",
         "节奏天国奇迹之星"
       ],
@@ -1100,6 +1848,17 @@
       "reviewed_at": "2026-08-17T11:12:23.079183+00:00",
       "title_a": "女巫之血 Witchblood",
       "title_b": "女巫之火 Witchfire"
+    },
+    {
+      "normalized_titles": [
+        "女王领地",
+        "王冠领地crownhold"
+      ],
+      "decision": "distinct",
+      "reason": "《女王领地》（Queen’s Domain）为独立作品；与《王冠领地》仅中文名形似，开发与玩法均不同。",
+      "reviewed_at": "2026-11-02T02:16:28.668484+00:00",
+      "title_a": "女王领地",
+      "title_b": "王冠领地 Crownhold"
     },
     {
       "normalized_titles": [
@@ -1136,6 +1895,28 @@
     },
     {
       "normalized_titles": [
+        "宇宙机器人",
+        "宇宙机器人astrobot"
+      ],
+      "decision": "same",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:11.298980+00:00",
+      "title_a": "宇宙机器人",
+      "title_b": "宇宙机器人 ASTRO BOT"
+    },
+    {
+      "normalized_titles": [
+        "守墓人",
+        "守墓人2"
+      ],
+      "decision": "same",
+      "reason": "Gamer520标题误标；详情正文明确为Graveyard Keeper 2，和库内续作同一作品。",
+      "reviewed_at": "2026-11-13T04:53:52.081990+00:00",
+      "title_a": "守墓人",
+      "title_b": "守墓人2"
+    },
+    {
+      "normalized_titles": [
         "守墓人2",
         "守墓人2graveyardkeeper2"
       ],
@@ -1144,6 +1925,61 @@
       "reviewed_at": "2026-10-07T01:21:30.045522+00:00",
       "title_a": "守墓人2",
       "title_b": "守墓人2 Graveyard Keeper 2"
+    },
+    {
+      "normalized_titles": [
+        "宝可梦传说z-a",
+        "宝可梦传说z-apokémonlegendsz-a"
+      ],
+      "decision": "same",
+      "reason": "中文规范标题相同，来源条目是已收录作品的PC重复发布；与阿尔宙斯是不同作品。",
+      "reviewed_at": "2026-11-13T14:33:25.818194+00:00",
+      "title_a": "宝可梦传说 Z-A",
+      "title_b": "宝可梦传说 Z-A Pokémon Legends: Z-A"
+    },
+    {
+      "normalized_titles": [
+        "宝可梦传说z-a",
+        "宝可梦传说阿尔宙斯pokémonlegendsarceus"
+      ],
+      "decision": "distinct",
+      "reason": "系列不同作品，Z-A与Arceus的地区与主角任务不同；Z-A的same裁决已存在。",
+      "reviewed_at": "2026-11-14T05:58:17.814962+00:00",
+      "title_a": "宝可梦传说 Z-A",
+      "title_b": "宝可梦传说 阿尔宙斯 Pokémon Legends: Arceus"
+    },
+    {
+      "normalized_titles": [
+        "宝可梦传说z-apokémonlegendsz-a",
+        "宝可梦传说阿尔宙斯"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.708987+00:00",
+      "title_a": "宝可梦传说 阿尔宙斯",
+      "title_b": "宝可梦传说 Z-A Pokémon Legends: Z-A"
+    },
+    {
+      "normalized_titles": [
+        "宝可梦传说z-apokémonlegendsz-a",
+        "宝可梦传说阿尔宙斯pokémonlegendsarceus"
+      ],
+      "decision": "distinct",
+      "reason": "《宝可梦传说 Z-A》与《宝可梦传说 阿尔宙斯》是系列中的不同游戏作品。",
+      "reviewed_at": "2026-10-26T02:03:12.570648+00:00",
+      "title_a": "宝可梦传说 Z-A Pokémon Legends: Z-A",
+      "title_b": "宝可梦传说 阿尔宙斯 Pokémon Legends: Arceus"
+    },
+    {
+      "normalized_titles": [
+        "宝可梦传说阿尔宙斯",
+        "宝可梦传说阿尔宙斯pokémonlegendsarceus"
+      ],
+      "decision": "same",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.580455+00:00",
+      "title_a": "宝可梦传说 阿尔宙斯",
+      "title_b": "宝可梦传说 阿尔宙斯 Pokémon Legends: Arceus"
     },
     {
       "normalized_titles": [
@@ -1170,6 +2006,28 @@
     {
       "normalized_titles": [
         "宠物幸存者petssurvivors",
+        "归魂幸存者revenantsurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "不同英文名与世界观，均为幸存者类型中的独立游戏。",
+      "reviewed_at": "2026-11-11T09:21:38.368635+00:00",
+      "title_a": "归魂幸存者 Revenant Survivors",
+      "title_b": "宠物幸存者 Pets Survivors"
+    },
+    {
+      "normalized_titles": [
+        "宠物幸存者petssurvivors",
+        "战锤幸存者warhammersurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "Warhammer Survivors与Pets Survivors是不同授权题材作品；幸存者是类型词。",
+      "reviewed_at": "2026-11-11T09:21:39.073853+00:00",
+      "title_a": "战锤幸存者 Warhammer Survivors",
+      "title_b": "宠物幸存者 Pets Survivors"
+    },
+    {
+      "normalized_titles": [
+        "宠物幸存者petssurvivors",
         "星域幸存者eonsurvivor"
       ],
       "decision": "distinct",
@@ -1191,6 +2049,39 @@
     },
     {
       "normalized_titles": [
+        "宠物幸存者petssurvivors",
+        "狡猾的幸存者craftysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "名称中的幸存者仅为类型描述；作品开发者与核心玩法均不同。",
+      "reviewed_at": "2026-11-09T00:47:23.000761+00:00",
+      "title_a": "狡猾的幸存者 Crafty Survivors",
+      "title_b": "宠物幸存者 Pets Survivors"
+    },
+    {
+      "normalized_titles": [
+        "审判幸存者trialssurvivors",
+        "狡猾的幸存者craftysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:34.471946+00:00",
+      "title_a": "狡猾的幸存者 Crafty Survivors",
+      "title_b": "审判幸存者 Trials Survivors"
+    },
+    {
+      "normalized_titles": [
+        "审判幸存者trialssurvivors",
+        "遗迹之门幸存者ruinsgatesurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:33.966855+00:00",
+      "title_a": "遗迹之门 幸存者 RuiNsGate Survivors",
+      "title_b": "审判幸存者 Trials Survivors"
+    },
+    {
+      "normalized_titles": [
         "寂静之冠",
         "寂静之歌songsofsilence"
       ],
@@ -1199,6 +2090,17 @@
       "reviewed_at": "2026-08-21T11:15:50.141616+00:00",
       "title_a": "寂静之冠",
       "title_b": "寂静之歌（Songs of Silence）"
+    },
+    {
+      "normalized_titles": [
+        "寂静岭3",
+        "寂静岭4"
+      ],
+      "decision": "distinct",
+      "reason": "系列编号4与3不同，属于不同作品。",
+      "reviewed_at": "2026-10-26T02:00:11.351489+00:00",
+      "title_a": "寂静岭4",
+      "title_b": "寂静岭3"
     },
     {
       "normalized_titles": [
@@ -1213,6 +2115,72 @@
     },
     {
       "normalized_titles": [
+        "寂静岭3",
+        "寂静岭pt"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:35.227310+00:00",
+      "title_a": "寂静岭PT",
+      "title_b": "寂静岭3"
+    },
+    {
+      "normalized_titles": [
+        "寂静岭3",
+        "寂静岭暴雨"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:10.105595+00:00",
+      "title_a": "寂静岭 暴雨",
+      "title_b": "寂静岭3"
+    },
+    {
+      "normalized_titles": [
+        "寂静岭4",
+        "寂静岭f"
+      ],
+      "decision": "distinct",
+      "reason": "《寂静岭4》与《寂静岭F》是不同作品。",
+      "reviewed_at": "2026-10-26T02:00:11.482008+00:00",
+      "title_a": "寂静岭4",
+      "title_b": "寂静岭F"
+    },
+    {
+      "normalized_titles": [
+        "寂静岭8暴雨silenthilldownpour",
+        "寂静岭暴雨"
+      ],
+      "decision": "same",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.846878+00:00",
+      "title_a": "寂静岭 暴雨",
+      "title_b": "寂静岭8 暴雨 Silent Hill: Downpour"
+    },
+    {
+      "normalized_titles": [
+        "寂静岭f",
+        "寂静岭pt"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:35.353325+00:00",
+      "title_a": "寂静岭PT",
+      "title_b": "寂静岭F"
+    },
+    {
+      "normalized_titles": [
+        "寂静岭f",
+        "寂静岭暴雨"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:10.247490+00:00",
+      "title_a": "寂静岭 暴雨",
+      "title_b": "寂静岭F"
+    },
+    {
+      "normalized_titles": [
         "展翅翱翔",
         "展翅翱翔wingspan"
       ],
@@ -1221,6 +2189,17 @@
       "reviewed_at": "2026-07-30T23:53:51.083521+00:00",
       "title_a": "展翅翱翔 Wingspan",
       "title_b": "展翅翱翔"
+    },
+    {
+      "normalized_titles": [
+        "山羊模拟器3",
+        "猎人模拟器3"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:10.392929+00:00",
+      "title_a": "山羊模拟器3",
+      "title_b": "猎人模拟器3"
     },
     {
       "normalized_titles": [
@@ -1243,6 +2222,28 @@
       "reviewed_at": "2026-08-28T13:15:33.209208+00:00",
       "title_a": "币圈模拟器",
       "title_b": "浣币模拟器"
+    },
+    {
+      "normalized_titles": [
+        "帝国时代2",
+        "帝国时代2决定版ageofempiresiidefinitiveedition"
+      ],
+      "decision": "same",
+      "reason": "来源详情指向原版Age of Kings；库内Definitive Edition包含原作战役和核心内容，按同一游戏、不同版本处理。",
+      "reviewed_at": "2026-11-02T02:16:34.550206+00:00",
+      "title_a": "帝国时代2",
+      "title_b": "帝国时代2 决定版 Age of Empires II Definitive Edition"
+    },
+    {
+      "normalized_titles": [
+        "帝国时代2",
+        "帝国时代ivageofempiresiv"
+      ],
+      "decision": "distinct",
+      "reason": "Age of Empires II与Age of Empires IV为不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:34.149999+00:00",
+      "title_a": "帝国时代2",
+      "title_b": "帝国时代 IV Age of Empires IV"
     },
     {
       "normalized_titles": [
@@ -1301,6 +2302,17 @@
     },
     {
       "normalized_titles": [
+        "幻想世界fantasyworld",
+        "幻想进度条fantasybar"
+      ],
+      "decision": "distinct",
+      "reason": "Fantasy Bar与Fantasy World是不同作品，泛幻想词汇造成相似。",
+      "reviewed_at": "2026-11-11T09:21:38.143867+00:00",
+      "title_a": "幻想进度条 Fantasy Bar",
+      "title_b": "幻想世界 Fantasy World"
+    },
+    {
+      "normalized_titles": [
         "幻想少女大战",
         "幻想少女大战流浪者之梦"
       ],
@@ -1320,6 +2332,17 @@
       "reviewed_at": "2026-08-21T11:15:53.767178+00:00",
       "title_a": "幻想生活i 转圈圈的龙和偷取时间的少女",
       "title_b": "幻想生活幻想生活i 转圈圈的龙和偷取时间的少女"
+    },
+    {
+      "normalized_titles": [
+        "幻想进度条fantasybar",
+        "幻想鱼箱fantasyaquarium"
+      ],
+      "decision": "distinct",
+      "reason": "Fantasy Bar为放置RPG，Fantasy Aquarium为水族箱主题作品，英文名与玩法不同。",
+      "reviewed_at": "2026-11-11T09:21:38.029594+00:00",
+      "title_a": "幻想进度条 Fantasy Bar",
+      "title_b": "幻想鱼箱 Fantasy Aquarium"
     },
     {
       "normalized_titles": [
@@ -1346,12 +2369,45 @@
     {
       "normalized_titles": [
         "异度之刃2",
+        "异度之刃决定版"
+      ],
+      "decision": "distinct",
+      "reason": "《异度之刃：决定版》与《异度之刃2》为系列不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:30.991723+00:00",
+      "title_a": "异度之刃 决定版",
+      "title_b": "异度之刃2"
+    },
+    {
+      "normalized_titles": [
+        "异度之刃2",
         "异度之刃决定版xenobladechroniclesde"
       ],
       "decision": "distinct",
       "reason": "二代与一代决定版，不同作品",
       "reviewed_at": "2026-07-30T01:37:25.104797+00:00",
       "title_a": "异度之刃2",
+      "title_b": "异度之刃 决定版 Xenoblade Chronicles DE"
+    },
+    {
+      "normalized_titles": [
+        "异度之刃3",
+        "异度之刃3国语配音版"
+      ],
+      "decision": "same",
+      "reason": "系列编号与游戏内容均确认是同一款《异度之刃3》，扫描条目是另一版本。",
+      "reviewed_at": "2026-11-13T04:53:52.215599+00:00",
+      "title_a": "异度之刃3",
+      "title_b": "异度之刃3 国语配音版"
+    },
+    {
+      "normalized_titles": [
+        "异度之刃决定版",
+        "异度之刃决定版xenobladechroniclesde"
+      ],
+      "decision": "same",
+      "reason": "Gamer520详情确认是同一作 Xenoblade Chronicles Definitive Edition 的PC转译版本。",
+      "reviewed_at": "2026-11-02T02:16:30.655591+00:00",
+      "title_a": "异度之刃 决定版",
       "title_b": "异度之刃 决定版 Xenoblade Chronicles DE"
     },
     {
@@ -1364,6 +2420,28 @@
       "reviewed_at": "2026-07-25T11:37:38.259459+00:00",
       "title_a": "异能追忆 Staffer Retro",
       "title_b": "异能缉凶 Staffer Case"
+    },
+    {
+      "normalized_titles": [
+        "归魂幸存者revenantsurvivors",
+        "星域幸存者eonsurvivor"
+      ],
+      "decision": "distinct",
+      "reason": "不同英文名、设定与作品身份。",
+      "reviewed_at": "2026-11-11T09:21:38.600831+00:00",
+      "title_a": "归魂幸存者 Revenant Survivors",
+      "title_b": "星域幸存者 EON Survivor"
+    },
+    {
+      "normalized_titles": [
+        "归魂幸存者revenantsurvivors",
+        "狡猾的幸存者craftysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "不同作品，幸存者是类型描述词。",
+      "reviewed_at": "2026-11-11T09:21:38.482946+00:00",
+      "title_a": "归魂幸存者 Revenant Survivors",
+      "title_b": "狡猾的幸存者 Crafty Survivors"
     },
     {
       "normalized_titles": [
@@ -1411,6 +2489,61 @@
     },
     {
       "normalized_titles": [
+        "怪物猎人gu",
+        "怪物猎人p3高清版"
+      ],
+      "decision": "distinct",
+      "reason": "怪物猎人P3 高清版对应2010年《携带版3rd》的PS3高清移植，沿用第三代的结云村、任务狩猎与素材制装；库内《怪物猎人GU》是第四代《Generations》的扩充版，作品本体与任务/怪物内容不同，不能按系列名合并。",
+      "reviewed_at": "2026-11-02T04:50:19.819551+00:00",
+      "title_a": "怪物猎人P3 高清版",
+      "title_b": "怪物猎人GU"
+    },
+    {
+      "normalized_titles": [
+        "怪物猎人gu",
+        "怪物猎人世界冰原"
+      ],
+      "decision": "distinct",
+      "reason": "Generations Ultimate与World: Iceborne为系列不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:31.832226+00:00",
+      "title_a": "怪物猎人GU",
+      "title_b": "怪物猎人世界 冰原"
+    },
+    {
+      "normalized_titles": [
+        "怪物猎人gu",
+        "怪物猎人崛起曙光"
+      ],
+      "decision": "distinct",
+      "reason": "Generations Ultimate与Rise: Sunbreak为系列不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:32.134145+00:00",
+      "title_a": "怪物猎人GU",
+      "title_b": "怪物猎人崛起 曙光"
+    },
+    {
+      "normalized_titles": [
+        "怪物猎人gu",
+        "怪物猎人荒野"
+      ],
+      "decision": "distinct",
+      "reason": "Generations Ultimate与Wilds为系列不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:31.549999+00:00",
+      "title_a": "怪物猎人GU",
+      "title_b": "怪物猎人 荒野"
+    },
+    {
+      "normalized_titles": [
+        "恐惧试炼dreadtrials",
+        "恐惧里程dreadmiles"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:10.742073+00:00",
+      "title_a": "恐惧里程 Dreadmiles",
+      "title_b": "恐惧试炼 Dread Trials"
+    },
+    {
+      "normalized_titles": [
         "恶魔城贝尔蒙特的诅咒",
         "恶魔城贝尔蒙特的诅咒castlevaniabelmont’scurse"
       ],
@@ -1419,6 +2552,39 @@
       "reviewed_at": "2026-10-15T10:57:44.097754+00:00",
       "title_a": "恶魔城 贝尔蒙特的诅咒",
       "title_b": "恶魔城 贝尔蒙特的诅咒 Castlevania: Belmont’s Curse"
+    },
+    {
+      "normalized_titles": [
+        "恶魔夜疯狂",
+        "恶魔夜疯狂demons’nightfever"
+      ],
+      "decision": "same",
+      "reason": "PC 与 Switch 来源采用中文短名和英文全名，均为 DEMONS’ NIGHT FEVER；合并为一条跨平台记录。",
+      "reviewed_at": "2026-10-23T09:46:20.660505+00:00",
+      "title_a": "恶魔夜疯狂",
+      "title_b": "恶魔夜疯狂 DEMONS’ NIGHT FEVER"
+    },
+    {
+      "normalized_titles": [
+        "恶魔夜疯狂",
+        "恶魔狂欢deviljam"
+      ],
+      "decision": "distinct",
+      "reason": "候选 DEMONS’ NIGHT FEVER 是网格战棋 RPG；库内 Devil Jam 是自动攻击的幸存者类动作游戏。",
+      "reviewed_at": "2026-10-23T09:46:14.191890+00:00",
+      "title_a": "恶魔夜疯狂",
+      "title_b": "恶魔狂欢 Devil Jam"
+    },
+    {
+      "normalized_titles": [
+        "恶魔夜疯狂demons’nightfever",
+        "恶魔狂欢deviljam"
+      ],
+      "decision": "distinct",
+      "reason": "候选为格子战棋 RPG DEMONS’ NIGHT FEVER，库内 Devil Jam 为幸存者类动作游戏。",
+      "reviewed_at": "2026-10-23T09:46:18.072462+00:00",
+      "title_a": "恶魔夜疯狂 DEMONS’ NIGHT FEVER",
+      "title_b": "恶魔狂欢 Devil Jam"
     },
     {
       "normalized_titles": [
@@ -1452,6 +2618,17 @@
       "reviewed_at": "2026-10-07T01:21:30.239133+00:00",
       "title_a": "我的世界 地下城2 完美版",
       "title_b": "我的世界 地下城2"
+    },
+    {
+      "normalized_titles": [
+        "战争机器2",
+        "战争机器事变日"
+      ],
+      "decision": "distinct",
+      "reason": "《战争机器2》与《战争机器：事变日》是不同编号/时期的作品。",
+      "reviewed_at": "2026-10-26T02:00:11.215347+00:00",
+      "title_a": "战争机器2",
+      "title_b": "战争机器 事变日"
     },
     {
       "normalized_titles": [
@@ -1525,10 +2702,43 @@
         "拾光旅人卡带版outbound"
       ],
       "decision": "same",
-      "reason": "同一 Outbound 作品，卡带版为版本/媒介描述。",
-      "reviewed_at": "2026-08-15T10:00:25.186299+00:00",
+      "reason": "两条 Gamer520 记录对应同一款 Outbound，卡带版只是媒介描述。",
+      "reviewed_at": "2026-10-26T02:00:10.096329+00:00",
       "title_a": "拾光旅人 Outbound",
       "title_b": "拾光旅人卡带版 Outbound"
+    },
+    {
+      "normalized_titles": [
+        "拾荒之地",
+        "荒暗之地wilderdark"
+      ],
+      "decision": "distinct",
+      "reason": "Wilderdark是第一人称恐怖生存游戏，拾荒之地为另一款作品，中文名相似但英文名与游戏身份不同。",
+      "reviewed_at": "2026-11-11T09:21:37.696376+00:00",
+      "title_a": "荒暗之地 Wilderdark",
+      "title_b": "拾荒之地"
+    },
+    {
+      "normalized_titles": [
+        "挂机修仙",
+        "挂机放置修仙录"
+      ],
+      "decision": "distinct",
+      "reason": "Steam/TapTap页面确认《挂机放置修仙录》为另一独立产品，与库内《挂机修仙》不是同一作品。",
+      "reviewed_at": "2026-11-02T02:16:29.629561+00:00",
+      "title_a": "挂机放置修仙录",
+      "title_b": "挂机修仙"
+    },
+    {
+      "normalized_titles": [
+        "挂机魔王",
+        "挂机魔王2"
+      ],
+      "decision": "distinct",
+      "reason": "《挂机魔王 II》是编号续作，详情页明确有独立职业、离线成长和新终局系统，不是原作标题别名。",
+      "reviewed_at": "2026-10-27T23:14:38.198762+00:00",
+      "title_a": "挂机魔王2",
+      "title_b": "挂机魔王"
     },
     {
       "normalized_titles": [
@@ -1551,6 +2761,17 @@
       "reviewed_at": "2026-08-03T11:18:25.899661+00:00",
       "title_a": "挖掘者米娜 Mina the Hollower",
       "title_b": "挖掘者米娜"
+    },
+    {
+      "normalized_titles": [
+        "掠宝旅团lootbound",
+        "转运军团slotbound"
+      ],
+      "decision": "distinct",
+      "reason": "Slotbound是老虎机召唤军队的自走棋防守，Lootbound是不同标题的作品。",
+      "reviewed_at": "2026-11-14T05:58:17.683003+00:00",
+      "title_a": "转运军团 Slotbound",
+      "title_b": "掠宝旅团 Lootbound"
     },
     {
       "normalized_titles": [
@@ -1587,14 +2808,69 @@
     },
     {
       "normalized_titles": [
+        "文明6sidmeier’scivilizationvi",
+        "文明7sidmeier'scivilizationvii"
+      ],
+      "decision": "distinct",
+      "reason": "作品编号分别为VII和VI，是不同代的文明系列游戏；本次候选《文明6》不与库内《文明7》重复。",
+      "reviewed_at": "2026-11-11T09:26:40.503944+00:00",
+      "title_a": "文明7 Sid Meier's Civilization VII",
+      "title_b": "文明6 Sid Meier’s Civilization VI"
+    },
+    {
+      "normalized_titles": [
+        "文明6sidmeier’scivilizationvi",
+        "文明7sidmeier’scivilizationvii"
+      ],
+      "decision": "distinct",
+      "reason": "作品编号分别为VII和VI，是不同代的文明系列游戏；本次候选《文明6》不与库内《文明7》重复。",
+      "reviewed_at": "2026-11-11T09:24:30.294203+00:00",
+      "title_a": "文明7 Sid Meier’s Civilization VII",
+      "title_b": "文明6 Sid Meier’s Civilization VI"
+    },
+    {
+      "normalized_titles": [
+        "文明6sidmeier’scivilizationvi",
+        "文明7sidmeier’scivilization®vii"
+      ],
+      "decision": "distinct",
+      "reason": "系列不同代；文明VII的标点变体same裁决已存在。",
+      "reviewed_at": "2026-11-14T05:58:18.086274+00:00",
+      "title_a": "文明7 Sid Meier’s Civilization® VII",
+      "title_b": "文明6 Sid Meier’s Civilization VI"
+    },
+    {
+      "normalized_titles": [
         "文明7sidmeier'scivilizationvii",
         "文明7sidmeier’scivilization®vii"
       ],
       "decision": "same",
-      "reason": "仅标点符号差异，同一游戏。",
-      "reviewed_at": "2026-10-07T01:13:57.562751+00:00",
+      "reason": "仅英文标点及注册符号差异，同一款文明VII；现有条目已覆盖PC/Switch。",
+      "reviewed_at": "2026-11-13T14:33:25.925837+00:00",
       "title_a": "文明7 Sid Meier’s Civilization® VII",
       "title_b": "文明7 Sid Meier's Civilization VII"
+    },
+    {
+      "normalized_titles": [
+        "斯普拉遁3",
+        "斯普拉遁3splatoon3"
+      ],
+      "decision": "same",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:10.928480+00:00",
+      "title_a": "斯普拉遁3",
+      "title_b": "斯普拉遁3 Splatoon 3"
+    },
+    {
+      "normalized_titles": [
+        "斯普拉遁3",
+        "斯普拉遁涂击队"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:11.069171+00:00",
+      "title_a": "斯普拉遁3",
+      "title_b": "斯普拉遁 涂击队"
     },
     {
       "normalized_titles": [
@@ -1719,6 +2995,61 @@
     },
     {
       "normalized_titles": [
+        "暗黑破坏神2",
+        "暗黑破坏神3diabloiii"
+      ],
+      "decision": "distinct",
+      "reason": "系列不同编号；暗黑2重制版的same裁决已存在。",
+      "reviewed_at": "2026-11-14T05:58:17.948077+00:00",
+      "title_a": "暗黑破坏神2",
+      "title_b": "暗黑破坏神3 Diablo III"
+    },
+    {
+      "normalized_titles": [
+        "暗黑破坏神3diabloiii",
+        "暗黑破坏神3夺魂之镰终极邪恶版"
+      ],
+      "decision": "same",
+      "reason": "详情确认是《暗黑破坏神3：夺魂之镰》完整版本，属于库内《暗黑破坏神3》。",
+      "reviewed_at": "2026-11-13T04:53:51.808293+00:00",
+      "title_a": "暗黑破坏神3 夺魂之镰 终极邪恶版",
+      "title_b": "暗黑破坏神3 Diablo III"
+    },
+    {
+      "normalized_titles": [
+        "暗黑纪元未知之地",
+        "黑暗星系未知之地"
+      ],
+      "decision": "same",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:10.556122+00:00",
+      "title_a": "暗黑纪元 未知之地",
+      "title_b": "黑暗星系 未知之地"
+    },
+    {
+      "normalized_titles": [
+        "最后一块防线lastblockstanding",
+        "最后屹立的房子lasthousestanding"
+      ],
+      "decision": "distinct",
+      "reason": "候选是以房屋防守25波尸潮的Last House Standing；库内Last Block Standing是另一款作品，英文标题与玩法对象均不同。",
+      "reviewed_at": "2026-10-27T23:14:38.576073+00:00",
+      "title_a": "最后屹立的房子 Last House Standing",
+      "title_b": "最后一块防线 Last Block Standing"
+    },
+    {
+      "normalized_titles": [
+        "最后的守护者thelastcaretaker",
+        "最后的守护者thelastguardian"
+      ],
+      "decision": "distinct",
+      "reason": "前者是少年与特里科的动作解谜冒险；后者是海平面上升后的第一人称生存建造游戏，名称和玩法均不同。",
+      "reviewed_at": "2026-10-23T09:46:13.808906+00:00",
+      "title_a": "最后的守护者 The Last Guardian",
+      "title_b": "最后的守护者（The Last Caretaker）"
+    },
+    {
+      "normalized_titles": [
         "最后的星舰thelaststarship",
         "最后的飞船lastspaceship"
       ],
@@ -1727,6 +3058,17 @@
       "reviewed_at": "2026-07-30T23:53:50.371248+00:00",
       "title_a": "最后的飞船 Last Spaceship",
       "title_b": "最后的星舰 The Last Starship"
+    },
+    {
+      "normalized_titles": [
+        "最后的营地曙光",
+        "最后的营地曙光thelastcampdawn"
+      ],
+      "decision": "same",
+      "reason": "Gamer520同一作品的中文标题，英文名和描述一致。",
+      "reviewed_at": "2026-10-27T23:14:38.319401+00:00",
+      "title_a": "最后的营地 曙光",
+      "title_b": "最后的营地 曙光 The Last Camp Dawn"
     },
     {
       "normalized_titles": [
@@ -1741,6 +3083,83 @@
     },
     {
       "normalized_titles": [
+        "最终幻想13-2",
+        "最终幻想x"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:12.104157+00:00",
+      "title_a": "最终幻想13-2",
+      "title_b": "最终幻想X"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想13-2",
+        "最终幻想维度1"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:12.224690+00:00",
+      "title_a": "最终幻想13-2",
+      "title_b": "最终幻想维度1"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想13-2",
+        "最终幻想维度2"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:12.517576+00:00",
+      "title_a": "最终幻想13-2",
+      "title_b": "最终幻想维度2"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想16finalfantasyxvi国语配音版",
+        "最终幻想9高清hd国语配音版"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:48.321502+00:00",
+      "title_a": "最终幻想16 FINAL FANTASY XVI 国语配音版",
+      "title_b": "最终幻想9 高清HD 国语配音版"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想16finalfantasyxvi国语配音版",
+        "最终幻想x"
+      ],
+      "decision": "distinct",
+      "reason": "根据作品编号、官方标题和实机内容确认是不同的作品。",
+      "reviewed_at": "2026-11-09T00:52:48.196340+00:00",
+      "title_a": "最终幻想16 FINAL FANTASY XVI 国语配音版",
+      "title_b": "最终幻想X"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想16国语配音版",
+        "最终幻想9高清hd国语配音版"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:33.107961+00:00",
+      "title_a": "最终幻想16 国语配音版",
+      "title_b": "最终幻想9 高清HD 国语配音版"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想16国语配音版",
+        "最终幻想x"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:32.983275+00:00",
+      "title_a": "最终幻想16 国语配音版",
+      "title_b": "最终幻想X"
+    },
+    {
+      "normalized_titles": [
         "最终幻想33d重制版",
         "最终幻想7重生finalfantasyviirebirth"
       ],
@@ -1749,6 +3168,17 @@
       "reviewed_at": "2026-08-15T10:00:25.952153+00:00",
       "title_a": "最终幻想3 3D重制版",
       "title_b": "最终幻想7 重生 FINAL FANTASY VII REBIRTH"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想6像素复刻版",
+        "最终幻想x"
+      ],
+      "decision": "distinct",
+      "reason": "《最终幻想VI》与《最终幻想X》为系列不同编号作品，不是别名或重制版本。",
+      "reviewed_at": "2026-11-02T02:16:29.342796+00:00",
+      "title_a": "最终幻想6 像素复刻版",
+      "title_b": "最终幻想X"
     },
     {
       "normalized_titles": [
@@ -1775,6 +3205,28 @@
     {
       "normalized_titles": [
         "最终幻想x",
+        "最终幻想共鸣"
+      ],
+      "decision": "distinct",
+      "reason": "FINAL FANTASY RESONANCE 是2026年的像素风系列新作，与编号十的《最终幻想X》不是同一作品。",
+      "reviewed_at": "2026-10-23T09:46:13.415433+00:00",
+      "title_a": "最终幻想 共鸣",
+      "title_b": "最终幻想X"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想x",
+        "最终幻想共鸣finalfantasyresonance"
+      ],
+      "decision": "distinct",
+      "reason": "规范双语标题对应 FINAL FANTASY RESONANCE，与编号十的《最终幻想X》并非同一作品。",
+      "reviewed_at": "2026-10-23T09:47:57.436833+00:00",
+      "title_a": "最终幻想 共鸣 FINAL FANTASY RESONANCE",
+      "title_b": "最终幻想X"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想x",
         "最终幻想维度1"
       ],
       "decision": "distinct",
@@ -1793,6 +3245,28 @@
       "reviewed_at": "2026-10-07T01:13:55.524742+00:00",
       "title_a": "最终幻想X",
       "title_b": "最终幻想维度2"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想共鸣",
+        "最终幻想共鸣finalfantasyresonance"
+      ],
+      "decision": "same",
+      "reason": "Switch 来源标题是《最终幻想 共鸣》的短标题版本，与已有 PC/Switch 双语记录同作。",
+      "reviewed_at": "2026-10-23T09:50:35.256588+00:00",
+      "title_a": "最终幻想 共鸣",
+      "title_b": "最终幻想 共鸣 FINAL FANTASY RESONANCE"
+    },
+    {
+      "normalized_titles": [
+        "最终幻想共鸣finalfantasyresonance",
+        "最终幻想共鸣虚拟机版"
+      ],
+      "decision": "same",
+      "reason": "虚拟机版是同一作品的运行/版本描述，不是独立游戏。",
+      "reviewed_at": "2026-10-26T02:00:10.228512+00:00",
+      "title_a": "最终幻想 共鸣 虚拟机版",
+      "title_b": "最终幻想 共鸣 FINAL FANTASY RESONANCE"
     },
     {
       "normalized_titles": [
@@ -1819,6 +3293,17 @@
     {
       "normalized_titles": [
         "未来骑士团futureknight",
+        "逐步骑士increknight"
+      ],
+      "decision": "distinct",
+      "reason": "英文名、玩法和作品身份均不同，骑士为通用题材词。",
+      "reviewed_at": "2026-11-11T09:21:37.921365+00:00",
+      "title_a": "逐步骑士 IncreKnight",
+      "title_b": "未来骑士团 Future Knight"
+    },
+    {
+      "normalized_titles": [
+        "未来骑士团futureknight",
         "骑士团战knightsofbraveland"
       ],
       "decision": "distinct",
@@ -1826,6 +3311,17 @@
       "reviewed_at": "2026-08-17T11:12:23.204413+00:00",
       "title_a": "未来骑士团 Future Knight",
       "title_b": "骑士团战 Knights of Braveland"
+    },
+    {
+      "normalized_titles": [
+        "末日余生endus",
+        "核爆rpg末日余生atomrpg"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.446926+00:00",
+      "title_a": "末日余生 END US",
+      "title_b": "核爆RPG：末日余生 ATOM RPG"
     },
     {
       "normalized_titles": [
@@ -1837,6 +3333,17 @@
       "reviewed_at": "2026-10-07T01:13:56.129022+00:00",
       "title_a": "机械之犬 Dog in the Machine",
       "title_b": "机械之子 Machine Child"
+    },
+    {
+      "normalized_titles": [
+        "极限竞速地平线1",
+        "极限竞速地平线6"
+      ],
+      "decision": "distinct",
+      "reason": "Forza Horizon首作与Forza Horizon 6为系列不同编号作品。",
+      "reviewed_at": "2026-11-02T02:16:35.223533+00:00",
+      "title_a": "极限竞速地平线1",
+      "title_b": "极限竞速：地平线6"
     },
     {
       "normalized_titles": [
@@ -1881,6 +3388,94 @@
       "reviewed_at": "2026-09-14T15:12:07.538215+00:00",
       "title_a": "模拟农场26 Farming Simulator 26",
       "title_b": "模拟农场25"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间1",
+        "死亡空间2deadspace2"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:34.975541+00:00",
+      "title_a": "死亡空间1",
+      "title_b": "死亡空间2 Dead Space 2"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间1",
+        "死亡空间3deadspace3"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:34.851593+00:00",
+      "title_a": "死亡空间1",
+      "title_b": "死亡空间3 Dead Space 3"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间1",
+        "死亡空间hd"
+      ],
+      "decision": "same",
+      "reason": "详情和作品标识确认是同一款游戏的版本或平台条目，保留原库判断。",
+      "reviewed_at": "2026-11-09T00:44:34.726093+00:00",
+      "title_a": "死亡空间1",
+      "title_b": "死亡空间HD"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间2",
+        "死亡空间hd"
+      ],
+      "decision": "distinct",
+      "reason": "候选为 Dead Space 2，库内为 Dead Space 首作高清版，系列作品不同。",
+      "reviewed_at": "2026-10-23T09:46:17.662928+00:00",
+      "title_a": "死亡空间2",
+      "title_b": "死亡空间HD"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间2deadspace2",
+        "死亡空间3deadspace3"
+      ],
+      "decision": "distinct",
+      "reason": "Dead Space 3 与 Dead Space 2 是编号不同的独立续作。",
+      "reviewed_at": "2026-10-26T02:03:12.301601+00:00",
+      "title_a": "死亡空间3 Dead Space 3",
+      "title_b": "死亡空间2 Dead Space 2"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间2deadspace2",
+        "死亡空间hd"
+      ],
+      "decision": "distinct",
+      "reason": "候选为 Dead Space 2，库内《死亡空间HD》指 Dead Space 首作高清版，系列作品不同。",
+      "reviewed_at": "2026-10-23T09:47:57.657170+00:00",
+      "title_a": "死亡空间2 Dead Space 2",
+      "title_b": "死亡空间HD"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间3",
+        "死亡空间hd"
+      ],
+      "decision": "distinct",
+      "reason": "死亡空间3是系列第三部作品；死亡空间HD对应首作高清版。",
+      "reviewed_at": "2026-10-26T02:00:10.766566+00:00",
+      "title_a": "死亡空间3",
+      "title_b": "死亡空间HD"
+    },
+    {
+      "normalized_titles": [
+        "死亡空间3deadspace3",
+        "死亡空间hd"
+      ],
+      "decision": "distinct",
+      "reason": "Dead Space 3 是系列第三作；死亡空间HD对应首作高清版。",
+      "reviewed_at": "2026-10-26T02:03:12.435915+00:00",
+      "title_a": "死亡空间3 Dead Space 3",
+      "title_b": "死亡空间HD"
     },
     {
       "normalized_titles": [
@@ -2082,6 +3677,39 @@
     },
     {
       "normalized_titles": [
+        "火焰纹章万缕千丝",
+        "火焰纹章万缕千丝fireemblemfortune'sweave"
+      ],
+      "decision": "same",
+      "reason": "详情英文名一致，是同一作品的重复来源页面，不改原条目。",
+      "reviewed_at": "2026-11-14T05:58:17.015879+00:00",
+      "title_a": "火焰纹章 万缕千丝",
+      "title_b": "火焰纹章 万缕千丝 Fire Emblem: Fortune's Weave"
+    },
+    {
+      "normalized_titles": [
+        "火焰纹章无双风花雪月",
+        "火焰纹章风花雪月"
+      ],
+      "decision": "distinct",
+      "reason": "前者是火焰纹章 风花雪月本篇的Switch版本，后者是以无双动作战斗为核心的衍生作品，标题相似但不是同一游戏。",
+      "reviewed_at": "2026-11-11T09:21:37.473556+00:00",
+      "title_a": "火焰纹章 风花雪月",
+      "title_b": "火焰纹章 无双 风花雪月"
+    },
+    {
+      "normalized_titles": [
+        "火焰纹章无双风花雪月",
+        "火焰纹章风花雪月fireemblemthreehouses"
+      ],
+      "decision": "distinct",
+      "reason": "风花雪月本篇与无双衍生版是不同游戏；补充本篇英文名后的最终入库标题仍指向本篇。",
+      "reviewed_at": "2026-11-11T09:28:43.007655+00:00",
+      "title_a": "火焰纹章 无双 风花雪月",
+      "title_b": "火焰纹章 风花雪月 Fire Emblem: Three Houses"
+    },
+    {
+      "normalized_titles": [
         "点击地牢tapdungeon",
         "精灵地牢spiritdungeon"
       ],
@@ -2104,6 +3732,28 @@
     },
     {
       "normalized_titles": [
+        "炼狱幸存者purgatorysurvivors",
+        "狡猾的幸存者craftysurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:34.212090+00:00",
+      "title_a": "狡猾的幸存者 Crafty Survivors",
+      "title_b": "炼狱幸存者 Purgatory Survivors"
+    },
+    {
+      "normalized_titles": [
+        "炼狱幸存者purgatorysurvivors",
+        "遗迹之门幸存者ruinsgatesurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "对照Gamer520详情与系列编号、官方作品资料，确认并非同一款作品。",
+      "reviewed_at": "2026-11-09T00:44:34.090465+00:00",
+      "title_a": "遗迹之门 幸存者 RuiNsGate Survivors",
+      "title_b": "炼狱幸存者 Purgatory Survivors"
+    },
+    {
+      "normalized_titles": [
         "爱的传递",
         "爱的传递&爱在登入lovedeliveryandloveinlogin"
       ],
@@ -2123,6 +3773,28 @@
       "reviewed_at": "2026-10-18T06:27:25.387987+00:00",
       "title_a": "猎人之道2",
       "title_b": "狩猎之道2"
+    },
+    {
+      "normalized_titles": [
+        "猎天使魔女2bayonetta2",
+        "猎天使魔女3"
+      ],
+      "decision": "distinct",
+      "reason": "系列不同编号，猎天使魔女3是独立续作，不是猎天使魔女2的版本。",
+      "reviewed_at": "2026-11-13T04:53:51.670033+00:00",
+      "title_a": "猎天使魔女3",
+      "title_b": "猎天使魔女2 Bayonetta 2"
+    },
+    {
+      "normalized_titles": [
+        "猎天使魔女2bayonetta2",
+        "猎天使魔女3bayonetta3"
+      ],
+      "decision": "distinct",
+      "reason": "系列编号不同，官方资料分别对应第三作与第二作。",
+      "reviewed_at": "2026-11-23T07:55:51.051579+00:00",
+      "title_a": "猎天使魔女3 Bayonetta 3",
+      "title_b": "猎天使魔女2 Bayonetta 2"
     },
     {
       "normalized_titles": [
@@ -2192,6 +3864,17 @@
     },
     {
       "normalized_titles": [
+        "瑞奇与叮当",
+        "瑞奇与叮当时空跳转"
+      ],
+      "decision": "distinct",
+      "reason": "Switch候选为早期《瑞奇与叮当》移植版；与《时空跳转》是不同作品。",
+      "reviewed_at": "2026-11-02T02:16:33.765811+00:00",
+      "title_a": "瑞奇与叮当",
+      "title_b": "瑞奇与叮当 时空跳转"
+    },
+    {
+      "normalized_titles": [
         "生化危机1高清重制版",
         "生化危机4重制版"
       ],
@@ -2222,6 +3905,28 @@
       "reviewed_at": "2026-08-03T11:18:25.257790+00:00",
       "title_a": "真三国无双8 帝国",
       "title_b": "真・三国无双 起源"
+    },
+    {
+      "normalized_titles": [
+        "神曲战姬零域和鸣",
+        "神曲战姬零域和鸣valkyrietunesynthesisofsouls"
+      ],
+      "decision": "same",
+      "reason": "详情和作品标识确认是同一款游戏的版本或平台条目，保留原库判断。",
+      "reviewed_at": "2026-11-09T00:44:34.599903+00:00",
+      "title_a": "神曲战姬 零域和鸣 Valkyrie Tune Synthesis of Souls",
+      "title_b": "神曲战姬 零域和鸣"
+    },
+    {
+      "normalized_titles": [
+        "秋叶原迷踪",
+        "秋叶原迷踪akibalost"
+      ],
+      "decision": "same",
+      "reason": "候选 PC 来源与库内 Switch 记录均为同一款 AKIBA LOST，确认同作并合并平台。",
+      "reviewed_at": "2026-10-23T09:46:14.617559+00:00",
+      "title_a": "秋叶原迷踪",
+      "title_b": "秋叶原迷踪 AKIBA LOST"
     },
     {
       "normalized_titles": [
@@ -2280,6 +3985,17 @@
     },
     {
       "normalized_titles": [
+        "红色警戒1代command&conquerredalert",
+        "红色警戒2"
+      ],
+      "decision": "distinct",
+      "reason": "Red Alert 2与首作Red Alert是系列不同作品。",
+      "reviewed_at": "2026-11-02T02:16:36.003999+00:00",
+      "title_a": "红色警戒2",
+      "title_b": "红色警戒1代 Command & Conquer: Red Alert"
+    },
+    {
+      "normalized_titles": [
         "终末机兵nitrogenomega",
         "终末机兵正式版"
       ],
@@ -2288,6 +4004,17 @@
       "reviewed_at": "2026-07-16T11:05:40.557554+00:00",
       "title_a": "终末机兵 正式版",
       "title_b": "终末机兵 NITRO GEN OMEGA"
+    },
+    {
+      "normalized_titles": [
+        "终极街头霸王4ultrastreetfighteriv",
+        "街头霸王4"
+      ],
+      "decision": "same",
+      "reason": "街头霸王4候选是包含在最终版升级体系中的同一作品，属于版本/发行版差异。",
+      "reviewed_at": "2026-10-26T02:00:11.080360+00:00",
+      "title_a": "街头霸王4",
+      "title_b": "终极街头霸王4 Ultra Street Fighter IV"
     },
     {
       "normalized_titles": [
@@ -2302,6 +4029,17 @@
     },
     {
       "normalized_titles": [
+        "维多利亚3",
+        "维多利亚3终极版"
+      ],
+      "decision": "same",
+      "reason": "详情和作品标识确认是同一款游戏的版本或平台条目，保留原库判断。",
+      "reviewed_at": "2026-11-09T00:44:33.597961+00:00",
+      "title_a": "维多利亚3 终极版",
+      "title_b": "维多利亚3"
+    },
+    {
+      "normalized_titles": [
         "苍翼混沌效应",
         "苍翼混沌效应x"
       ],
@@ -2310,6 +4048,17 @@
       "reviewed_at": "2026-08-15T10:00:26.168642+00:00",
       "title_a": "苍翼 混沌效应X",
       "title_b": "苍翼 混沌效应"
+    },
+    {
+      "normalized_titles": [
+        "苍蓝雷霆gunvolt三棱合极版",
+        "苍蓝雷霆gunvolt三棱合极版azurestrikergunvolttrilogyenhanced"
+      ],
+      "decision": "same",
+      "reason": "中英文标题对应同一款三棱合极版。",
+      "reviewed_at": "2026-10-26T02:00:10.503380+00:00",
+      "title_a": "苍蓝雷霆 Gunvolt 三棱合极版",
+      "title_b": "苍蓝雷霆 GUNVOLT 三棱合极版 Azure Striker Gunvolt Trilogy Enhanced"
     },
     {
       "normalized_titles": [
@@ -2346,6 +4095,17 @@
     },
     {
       "normalized_titles": [
+        "蓝龙",
+        "蓝龙bluedragon"
+      ],
+      "decision": "same",
+      "reason": "Steam/官方原作信息确认《蓝龙 Blue Dragon》与Switch来源“蓝龙”是同一款由Mistwalker制作的2006年Xbox 360日式RPG；新来源是移植版标题，故现有PC/Switch库行已覆盖，无需新建或再次改平台。",
+      "reviewed_at": "2026-11-02T04:50:26.335488+00:00",
+      "title_a": "蓝龙 Blue Dragon",
+      "title_b": "蓝龙"
+    },
+    {
+      "normalized_titles": [
         "虐杀原形1",
         "虐杀原形2prototype2"
       ],
@@ -2354,6 +4114,17 @@
       "reviewed_at": "2026-10-18T06:27:26.088229+00:00",
       "title_a": "虐杀原形2 Prototype 2",
       "title_b": "虐杀原形1"
+    },
+    {
+      "normalized_titles": [
+        "虐杀原形1",
+        "虐杀原形prototype"
+      ],
+      "decision": "same",
+      "reason": "“虐杀原形1”是《虐杀原形》/Prototype的标题变体，与库内初代同作；此前已把Prototype 2判为不同续作。",
+      "reviewed_at": "2026-10-27T23:14:38.708589+00:00",
+      "title_a": "虐杀原形1",
+      "title_b": "虐杀原形 Prototype"
     },
     {
       "normalized_titles": [
@@ -2401,6 +4172,105 @@
     },
     {
       "normalized_titles": [
+        "超级马里奥兄弟惊奇",
+        "超级马里奥赛车supermariokart"
+      ],
+      "decision": "distinct",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:09.136112+00:00",
+      "title_a": "超级马里奥兄弟 惊奇",
+      "title_b": "超级马里奥赛车 Super Mario Kart"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥制造2",
+        "超级马里奥奥德赛"
+      ],
+      "decision": "distinct",
+      "reason": "奥德赛是3D平台探索，制造2是关卡创作及2D平台作品。",
+      "reviewed_at": "2026-11-14T05:58:17.284278+00:00",
+      "title_a": "超级马里奥 奥德赛",
+      "title_b": "超级马里奥制造2"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥制造2",
+        "超级马里奥奥德赛supermarioodyssey"
+      ],
+      "decision": "distinct",
+      "reason": "不同系列作品与玩法结构，奥德赛不是制造2。",
+      "reviewed_at": "2026-11-14T05:58:17.552090+00:00",
+      "title_a": "超级马里奥 奥德赛 Super Mario Odyssey",
+      "title_b": "超级马里奥制造2"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥制造2",
+        "超级马里奥赛车supermariokart"
+      ],
+      "decision": "distinct",
+      "reason": "Mario Maker 2与Super Mario Kart为系列中完全不同的游戏和玩法。",
+      "reviewed_at": "2026-11-02T02:16:31.273868+00:00",
+      "title_a": "超级马里奥制造2",
+      "title_b": "超级马里奥赛车 Super Mario Kart"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥奥德赛",
+        "超级马里奥赛车supermariokart"
+      ],
+      "decision": "distinct",
+      "reason": "奥德赛是3D平台探索，Super Mario Kart是赛车，不同游戏。",
+      "reviewed_at": "2026-11-14T05:58:17.151332+00:00",
+      "title_a": "超级马里奥 奥德赛",
+      "title_b": "超级马里奥赛车 Super Mario Kart"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥奥德赛supermarioodyssey",
+        "超级马里奥赛车supermariokart"
+      ],
+      "decision": "distinct",
+      "reason": "英文名与实际玩法均不同，奥德赛不是赛车。",
+      "reviewed_at": "2026-11-14T05:58:17.415656+00:00",
+      "title_a": "超级马里奥 奥德赛 Super Mario Odyssey",
+      "title_b": "超级马里奥赛车 Super Mario Kart"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥赛车",
+        "马里奥赛车8豪华版"
+      ],
+      "decision": "distinct",
+      "reason": "候选为1992年Super Mario Kart，库内为Mario Kart 8 Deluxe，系列中的不同作品。",
+      "reviewed_at": "2026-10-27T23:14:38.977200+00:00",
+      "title_a": "超级马里奥赛车",
+      "title_b": "马里奥赛车8 豪华版"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥赛车",
+        "马里奥赛车wiimariokartwii"
+      ],
+      "decision": "distinct",
+      "reason": "候选为1992年Super Mario Kart，库内为Mario Kart Wii，系列中的不同作品。",
+      "reviewed_at": "2026-10-27T23:14:38.843735+00:00",
+      "title_a": "超级马里奥赛车",
+      "title_b": "马里奥赛车Wii Mario Kart Wii"
+    },
+    {
+      "normalized_titles": [
+        "超级马里奥赛车supermariokart",
+        "马里奥赛车wiimariokartwii"
+      ],
+      "decision": "distinct",
+      "reason": "候选为1992年Super Mario Kart，库内为Mario Kart Wii，系列中的不同作品。",
+      "reviewed_at": "2026-10-27T23:17:15.874937+00:00",
+      "title_a": "超级马里奥赛车 Super Mario Kart",
+      "title_b": "马里奥赛车Wii Mario Kart Wii"
+    },
+    {
+      "normalized_titles": [
         "超级马里奥赛车wii",
         "马里奥赛车8豪华版"
       ],
@@ -2423,6 +4293,17 @@
     },
     {
       "normalized_titles": [
+        "路易吉洋馆3",
+        "路易吉洋馆3luigi’smansion3"
+      ],
+      "decision": "same",
+      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
+      "reviewed_at": "2026-11-23T01:30:08.690480+00:00",
+      "title_a": "路易吉洋馆3",
+      "title_b": "路易吉洋馆3 Luigi’s Mansion 3"
+    },
+    {
+      "normalized_titles": [
         "迪士尼梦幻星谷disneydreamlightvalley",
         "迪士尼梦幻星谷奇幻版"
       ],
@@ -2431,6 +4312,17 @@
       "reviewed_at": "2026-08-15T10:00:25.562105+00:00",
       "title_a": "迪士尼梦幻星谷 奇幻版",
       "title_b": "迪士尼梦幻星谷 Disney Dreamlight Valley"
+    },
+    {
+      "normalized_titles": [
+        "造物主2",
+        "造物主2reus2"
+      ],
+      "decision": "same",
+      "reason": "中英文标题对应同一款 Reus 2，候选为该游戏 Switch 版本。",
+      "reviewed_at": "2026-10-26T02:00:10.963764+00:00",
+      "title_a": "造物主2 Reus 2",
+      "title_b": "造物主2"
     },
     {
       "normalized_titles": [
@@ -2530,6 +4422,17 @@
       "reviewed_at": "2026-10-14T06:41:23.952126+00:00",
       "title_a": "鬼泣4",
       "title_b": "鬼泣4 特别版"
+    },
+    {
+      "normalized_titles": [
+        "鬼泣4",
+        "鬼泣4特别版devilmaycry4specialedition"
+      ],
+      "decision": "same",
+      "reason": "Switch 来源《鬼泣4》与已有 PC/Switch 特别版是同一基础作品，维持单一记录。",
+      "reviewed_at": "2026-10-23T09:46:21.083553+00:00",
+      "title_a": "鬼泣4",
+      "title_b": "鬼泣4 特别版 Devil May Cry 4 Special Edition"
     },
     {
       "normalized_titles": [

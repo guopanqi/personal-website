@@ -4,9 +4,11 @@ import re
 from collections.abc import Mapping
 from datetime import date
 from difflib import SequenceMatcher
+from functools import lru_cache
 from typing import Any
 
 from .doctor_reviews import review_key
+from .models import GAMER520_SOURCE_CATEGORY_PLAYABLE_TARGETS
 from .normalize import is_url_valid, normalize_title_key, normalize_url
 
 _CJK_AND_DIGITS = re.compile(r"[\u3400-\u9fff0-9]+")
@@ -105,7 +107,7 @@ def reconcile_items(
             )
             continue
 
-        similar_matches = _similar_title_matches(source["title"], rows)
+        similar_matches = _similar_title_matches(source["title"], rows, reviews=reviews)
         if similar_matches:
             reviewed_same: list[tuple[float, dict[str, str], Mapping[str, str]]] = []
             unresolved_matches: list[tuple[float, dict[str, str]]] = []
@@ -204,8 +206,10 @@ def _append_determined_match(
 ) -> None:
     # A manual record is already the canonical game record.  A Gamer520 scan
     # must acknowledge it without changing its source, platform, or judgement.
-    existing_platforms = row.get("平台", "").split("/")
-    group = "existing" if row.get("收录来源") == "manual" or platform in existing_platforms else "platform_merges"
+    existing_platforms = row.get("可玩平台", "").split("/")
+    source_targets = GAMER520_SOURCE_CATEGORY_PLAYABLE_TARGETS.get(platform, (platform,))
+    has_source_target = any(target in existing_platforms for target in source_targets)
+    group = "existing" if row.get("收录来源") == "manual" or has_source_target else "platform_merges"
     groups[group].append(
         {
             "source": source,
@@ -218,27 +222,46 @@ def _append_determined_match(
 def _similar_title_matches(
     source_title: str,
     rows: list[dict[str, str]],
+    *,
+    reviews: Mapping[tuple[str, str], Mapping[str, str]] | None = None,
 ) -> list[tuple[float, dict[str, str]]]:
     matches: list[tuple[float, dict[str, str]]] = []
+    source_key = normalize_title_key(source_title)
     for row in rows:
-        score = title_similarity(source_title, row.get("标题", ""))
-        if score >= 0.62:
+        title = row.get("标题", "")
+        score = title_similarity(source_title, title)
+        key = tuple(sorted((source_key, normalize_title_key(title))))
+        review = (reviews or {}).get(key)
+        # Explicit identity evidence wins over a fuzzy discovery threshold, e.g.
+        # a short Chinese alias versus a long bilingual canonical title.
+        if score >= 0.62 or (review and review.get("decision") == "same"):
             matches.append((score, row))
     matches.sort(key=lambda item: item[0], reverse=True)
     return matches
 
 
-def title_similarity(left: str, right: str) -> float:
-    left_key = normalize_title_key(left)
-    right_key = normalize_title_key(right)
+@lru_cache(maxsize=16384)
+def _title_parts(title: str) -> tuple[str, str]:
+    key = normalize_title_key(title)
+    return key, "".join(_CJK_AND_DIGITS.findall(key))
+
+
+def title_similarity(left: str, right: str, *, min_score: float = 0.0) -> float:
+    left_key, left_cjk = _title_parts(left)
+    right_key, right_cjk = _title_parts(right)
     if not left_key or not right_key:
         return 0.0
 
-    scores = [SequenceMatcher(None, left_key, right_key).ratio()]
-    left_cjk = "".join(_CJK_AND_DIGITS.findall(left_key))
-    right_cjk = "".join(_CJK_AND_DIGITS.findall(right_key))
+    def bounded_ratio(a: str, b: str) -> float:
+        matcher = SequenceMatcher(None, a, b)
+        # Both bounds are guaranteed to be >= ratio(); keep threshold matches.
+        if matcher.real_quick_ratio() < min_score or matcher.quick_ratio() < min_score:
+            return 0.0
+        return matcher.ratio()
+
+    scores = [bounded_ratio(left_key, right_key)]
     if min(len(left_cjk), len(right_cjk)) >= 4:
-        scores.append(SequenceMatcher(None, left_cjk, right_cjk).ratio())
+        scores.append(bounded_ratio(left_cjk, right_cjk))
         shorter, longer = sorted((left_cjk, right_cjk), key=len)
         if shorter in longer:
             coverage = len(shorter) / len(longer)
@@ -249,7 +272,7 @@ def title_similarity(left: str, right: str) -> float:
 def _match_view(row: dict[str, str], *, score: float) -> dict[str, Any]:
     return {
         "title": row.get("标题", ""),
-        "platform": row.get("平台", ""),
+        "playable_platforms": row.get("可玩平台", ""),
         "source": row.get("收录来源", ""),
         "url": row.get("来源链接", ""),
         "score": round(score, 3),

@@ -600,7 +600,7 @@ def test_export_platform():
     assert len(lines) == 2
     for line in lines:
         obj = json.loads(line)
-        assert obj["平台"] == "Switch"
+        assert obj["可玩平台"] == "Switch"
 
 
 def test_doctor_ok():

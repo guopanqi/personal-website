@@ -159,3 +159,16 @@ def test_reconcile_uses_same_doctor_review_to_classify_similar_source_as_existin
     assert result["summary"]["ambiguous"] == 0
     assert result["summary"]["existing"] == 1
     assert result["existing"][0]["reason"] == "doctor_review_same"
+
+
+def test_reviewed_short_alias_matches_below_fuzzy_threshold():
+    row = dict(read_csv(FIXTURE_CSV)[0])
+    row.update({"标题": "蓝龙 Blue Dragon", "可玩平台": "PC/Switch"})
+    reviews = {review_key("蓝龙", row["标题"]): {"decision": "same", "reason": "同作中英名称"}}
+    result = reconcile_items(
+        [row], [{"title": "蓝龙", "url": "https://www.gamer520.com/999999.html", "date": "2026-06-06"}],
+        platform="Switch", latest_date=date(2026, 6, 6), reviews=reviews,
+    )
+    assert len(result["existing"]) == 1
+    assert result["existing"][0]["reason"] == "doctor_review_same"
+    assert result["new"] == []

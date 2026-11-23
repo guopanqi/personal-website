@@ -11,7 +11,7 @@
 | 工作流 | `游戏库-Gamer520更新SKILL.md` | Gamer520 来源更新的执行流程 |
 | 临时 | `scratch/` | 个人札记、历史产物，不属于生产流程 |
 
-CLI 完整参考（命令、CSV schema、示例）见 `game_library_cli/README.md`。所有正式游戏库操作通过 `game_library_cli/game-library`，不要直接改 CSV、用户备注或来源游标。不要直接读取整份 CSV；使用 `search` 或 `export` 获取局部数据。不要创建流程中转文件；CLI 输出由 Agent 直接处理，持久化业务状态只写数据库和 Doctor 复核账本。
+CLI 完整参考（命令、CSV schema、示例）见 `game_library_cli/README.md`。所有正式游戏库操作通过 `game_library_cli/game-library`，不要直接改 CSV、用户备注或来源游标。不要直接读取整份 CSV；使用 `search` 或 `export` 获取局部数据。持久化业务状态只写数据库和 Doctor 复核账本。Gamer520 分批扫描可使用辅助命令在系统临时目录生成的一次性只读快照，运行结束后删除。
 
 ## 每日 Gamer520 更新
 
@@ -22,17 +22,17 @@ CLI 完整参考（命令、CSV schema、示例）见 `game_library_cli/README.m
 ```
 
 ```bash
-# 查看最新收录边界（PC / Switch 分别查）
+# 查看最新 Gamer520 记录（按可玩平台查）
 游戏收集agent/game_library_cli/game-library source gamer520 latest --platform PC --json
 游戏收集agent/game_library_cli/game-library source gamer520 latest --platform Switch --json
 
 # 搜索
 游戏收集agent/game_library_cli/game-library search "关键词" --json
 
-# 自动分页扫描与对账
-游戏收集agent/game_library_cli/game-library source gamer520 scan --platform all
+# 自动分页扫描与对账，打印摘要和临时快照路径
+python3 游戏收集agent/game_library_cli/gamer520_scan.py capture
 
-# 数据库通用体检
+# 全库历史问题体检（非每日必跑）
 游戏收集agent/game_library_cli/game-library doctor --json
 
 # 记录已复核的相似标题结论（先 --dry-run，再 --yes）
@@ -43,7 +43,7 @@ CLI 完整参考（命令、CSV schema、示例）见 `game_library_cli/README.m
 # 导出最近 N 天
 游戏收集agent/game_library_cli/game-library export --days 7 --json
 
-# 健康检查
+# 日常基础校验；本次身份变更可追加 --title "最终标题"
 游戏收集agent/game_library_cli/game-library validate
 ```
 

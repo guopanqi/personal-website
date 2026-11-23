@@ -59,7 +59,7 @@ def test_multiple_manual_entries_can_omit_source_urls(tmp_path):
         "assessment": {"tags": [], "judgment": "手工收藏。", "score": 4, "reason": "手工判断。", "user_note": "wishlist"},
         },
         {
-            "source": {"type": "manual", "platform": "PC", "title": "Manual Game Two"},
+            "source": {"type": "manual", "platform": "PC", "title": "Unrelated Adventure"},
             "assessment": {"tags": [], "judgment": "手工收藏。", "score": 4, "reason": "手工判断。", "user_note": "wishlist"},
         },
     ], ensure_ascii=False)
@@ -87,7 +87,7 @@ def test_add_requires_yes_for_persistent_write(tmp_path):
 def test_gamer520_scan_acknowledges_manual_match_without_platform_merge():
     manual = {
         "收录日期": "2026-08-21", "收录来源": "manual", "Gamer520帖子日期": "", "来源链接": "",
-        "平台": "PC", "标题": "Shared Game", "标签": "", "游戏判断": "", "推荐度": "4", "判断理由": "", "用户备注": "wishlist",
+        "可玩平台": "PC", "标题": "Shared Game", "标签": "", "游戏判断": "", "推荐度": "4", "判断理由": "", "用户备注": "wishlist",
     }
     item = {"title": "Shared Game", "raw_title": "Shared Game", "url": "https://www.gamer520.com/200001.html", "date": "2026-08-21", "date_text": ""}
     result = reconcile_items([manual], [item], platform="Switch", latest_date=date(2026, 8, 20))
