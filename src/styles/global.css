@@ -127,8 +127,7 @@ a:focus-visible {
 .category-heading {
   margin: 0 0 0.85rem;
   font-size: 0.86rem;
-  font-weight: 640;
-  letter-spacing: 0.08em;
+  font-weight: 400;
   color: var(--muted);
 }
 
@@ -137,7 +136,7 @@ a:focus-visible {
   display: block;
   margin-top: 0.2rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  letter-spacing: 0.03em;
 }
 
 .paper-entries {
@@ -148,7 +147,17 @@ a:focus-visible {
 }
 
 .paper-entries li + li {
-  border-top: 1px dashed rgba(218, 213, 202, 0.75);
+  position: relative;
+  border-top: 1px solid transparent;
+}
+
+.paper-entries li + li::before {
+  content: '';
+  position: absolute;
+  inset: -1px -0.45rem auto;
+  height: 1px;
+  pointer-events: none;
+  background: repeating-linear-gradient(to right, var(--line) 0 3px, transparent 3px 6px);
 }
 
 .entry-row {

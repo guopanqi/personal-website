@@ -18,20 +18,42 @@ games.sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 
 
     <section class="paper-section" aria-labelledby="writing-heading">
       <h2 id="writing-heading">散文<span lang="en">WRITING</span></h2>
-      <PostList posts={writing} section="writing" />
-      <a class="category-more" href={withBase('/writing/')}>查看全部散文 →</a>
+      <div class="section-entries">
+        <PostList posts={writing} section="writing" />
+        <a class="category-more" href={withBase('/writing/')}>查看全部散文 →</a>
+      </div>
     </section>
 
     <section class="paper-section" aria-labelledby="excerpts-heading">
       <h2 id="excerpts-heading">摘录<span lang="en">EXCERPTS</span></h2>
-      <PostList posts={excerpts} section="excerpts" />
-      <a class="category-more" href={withBase('/excerpts/')}>查看全部摘录 →</a>
+      <div class="section-entries">
+        <PostList posts={excerpts} section="excerpts" />
+        <a class="category-more" href={withBase('/excerpts/')}>查看全部摘录 →</a>
+      </div>
     </section>
 
     <section class="paper-section" aria-labelledby="games-heading">
       <h2 id="games-heading">游戏<span lang="en">GAMES</span></h2>
-      <GameList games={games.slice(0, 1)} />
-      <a class="category-more" href={withBase('/games/')}>查看全部游戏 →</a>
+      <div class="section-entries">
+        <GameList games={games.slice(0, 1)} />
+        <a class="category-more" href={withBase('/games/')}>查看全部游戏 →</a>
+      </div>
     </section>
   </div>
 </BaseLayout>
+
+<style>
+  @media (min-width: 481px) {
+    .paper-section {
+      display: grid;
+      grid-template-columns: clamp(5rem, 15%, 6.5rem) minmax(0, 1fr);
+      align-items: start;
+      column-gap: clamp(0.8rem, 2.5vw, 1.5rem);
+    }
+
+    .paper-section > h2 {
+      margin-bottom: 0;
+      padding-top: 0.68rem;
+    }
+  }
+</style>
