@@ -8,25 +8,25 @@ AI实现了资产和效果和游戏功能，让过去难以实现的东西变得
 
 ## 好的想法
 
-![[assets/Pasted image 20261018082339.png]]
+![[assets/关于tripo线下活动/screenshot-01.png]]
 这里有一个好的想法，TempRun，BeatSaber，MuseJump，超级特效俄罗斯方块 里都有一些反应，视觉刺激，音乐相结合的元素，他们的共同形状，以及这里的想法是，**把(AI程序编码擅长调用的) 像素化的视觉冲击力**，炫酷的转场和跑酷玩法相结合，共同打造体验。
 
 另一个想法是 **（AI廉价生成的）视频** 和游戏的衔接。（但我觉得成本太高，我试过了）
 
-![[assets/Pasted image 20261018084808.png]]
-![[assets/Pasted image 20261018084826.png]]
-![[assets/Pasted image 20261018083513.png]]
-![[assets/Pasted image 20261018082206.png]]
+![[assets/关于tripo线下活动/screenshot-02.png]]
+![[assets/关于tripo线下活动/screenshot-03.png]]
+![[assets/关于tripo线下活动/screenshot-04.png]]
+![[assets/关于tripo线下活动/screenshot-05.png]]
 实体化
 水墨画的渲染
 （艾迪芬奇的记忆的步行玩法，收集 * 寻找，一个完整的小故事的感动。
 
-![[assets/Pasted image 20261018082627.png]]
-![[assets/Pasted image 20261018082652.png]]
+![[assets/关于tripo线下活动/screenshot-06.png]]
+![[assets/关于tripo线下活动/screenshot-07.png]]
 Doodle Render，上色
 
 
-![[assets/Pasted image 20261018091629.png]]![[assets/Pasted image 20261018094804.png]]
+![[assets/关于tripo线下活动/screenshot-08.png]]![[assets/关于tripo线下活动/screenshot-09.png]]
 实体化，微缩城市
 
 
