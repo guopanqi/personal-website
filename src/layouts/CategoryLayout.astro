@@ -1,0 +1,19 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { withBase } from '../lib/base';
+
+interface Props {
+  title: string;
+  english: string;
+}
+
+const { title, english } = Astro.props;
+---
+
+<BaseLayout title={title}>
+  <div class="home-index">
+    <p class="article-kicker"><a href={withBase('/')}>← 首页</a></p>
+    <h1 class="category-heading">{title}<span lang="en">{english}</span></h1>
+    <slot />
+  </div>
+</BaseLayout>

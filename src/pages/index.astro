@@ -1,42 +1,37 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { withBase } from '../lib/base';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from '../components/PostList.astro';
+import GameList from '../components/GameList.astro';
 import { getSitePosts } from '../lib/posts';
+import { withBase } from '../lib/base';
 
-const posts = await getSitePosts();
-const games = await getCollection('games');
-const latest = [
-  ...posts.map((post) => ({
-    title: post.title,
-    date: post.date,
-    kind: post.section,
-    href: withBase(`${post.section === '摘录' ? '/excerpts' : '/writing'}/${post.path}`)
-  })),
-  ...games
-    .filter((game) => game.data.date instanceof Date)
-    .map((game) => ({
-      title: game.data.title,
-      date: game.data.date as Date,
-      kind: 'Game',
-      href: game.data.href
-    }))
-]
-  .sort((a, b) => b.date.getTime() - a.date.getTime())
-  .slice(0, 3);
+const [posts, games] = await Promise.all([getSitePosts(), getCollection('games')]);
+const writing = posts.filter((post) => post.section === '散文').slice(0, 1);
+const excerpts = posts.filter((post) => post.section === '摘录').slice(0, 4);
+games.sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0));
 ---
 
-<BaseLayout title="Home">
+<BaseLayout title="首页">
+  <div class="home-index">
+    <p class="index-intro">阅读摘录、游戏体验笔记，以及一些零散但想留下的想法。</p>
 
-  <p>
-    这是一些最新的内容：
-    {
-      latest.map((item, index) => (
-        <>
-          <a href={item.href}>{item.title}</a>
-          {index < latest.length - 1 ? '，' : ''}
-        </>
-      ))
-    }
-  </p>
+    <section class="paper-section" aria-labelledby="writing-heading">
+      <h2 id="writing-heading">散文<span lang="en">WRITING</span></h2>
+      <PostList posts={writing} section="writing" />
+      <a class="category-more" href={withBase('/writing/')}>查看全部散文 →</a>
+    </section>
+
+    <section class="paper-section" aria-labelledby="excerpts-heading">
+      <h2 id="excerpts-heading">摘录<span lang="en">EXCERPTS</span></h2>
+      <PostList posts={excerpts} section="excerpts" />
+      <a class="category-more" href={withBase('/excerpts/')}>查看全部摘录 →</a>
+    </section>
+
+    <section class="paper-section" aria-labelledby="games-heading">
+      <h2 id="games-heading">游戏<span lang="en">GAMES</span></h2>
+      <GameList games={games.slice(0, 1)} />
+      <a class="category-more" href={withBase('/games/')}>查看全部游戏 →</a>
+    </section>
+  </div>
 </BaseLayout>
