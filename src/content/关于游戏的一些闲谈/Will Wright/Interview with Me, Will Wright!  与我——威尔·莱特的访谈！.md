@@ -1,4 +1,4 @@
-https://socialtrain.lithium.com/t5/Video-Games/Interview-with-Me-Will-Wright/td-p/5887
+https://www.wired.com/story/the-creator/
 
 This article was taken from the September 2012 issue of Wired magazine. Be the first to read Wired's articles in print before they're posted online, and get your hands on loads of additional content by subscribing online.  
 本文节选自《连线》杂志 2012 年 9 月刊。订阅纸质版《连线》，便可在文章上线前抢先阅读，并获得大量额外内容。
@@ -125,9 +125,6 @@ It's a literacy that people will start developing, now we're able to capture so 
 
 You're going to have an interest in interpreting that. It's about people finding ways to get insight into themselves.  
 人们会开始有兴趣理解这些信息。关键在于，人们会借此找到了解自己、看见自己的方式。
-
-The Sims  
-《模拟人生》
 
 Both of these concepts seem to be about interactivity becoming more and more ingrained in what we do.  
 这两个概念似乎都和互动性越来越深地融入我们的生活有关。

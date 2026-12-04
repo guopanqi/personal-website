@@ -1,8 +1,5 @@
 https://www.discovermagazine.com/discover-interview-will-wright-15892
 
-The master of the computer god game tackles alien life and dreams up a world that would make Darwin drool.  
-这位电脑“上帝游戏”大师把目光投向外星生命，并构想出一个足以让达尔文垂涎的世界。
-
 Written by Alan Burdick  
 作者：艾伦·伯迪克
 

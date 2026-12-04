@@ -641,6 +641,28 @@
     },
     {
       "normalized_titles": [
+        "仓库猎人模拟器",
+        "猎人模拟器3"
+      ],
+      "decision": "distinct",
+      "reason": "仓库猎人围绕储物柜盲拍、鉴价转售与典当行经营；猎人模拟器围绕野外狩猎，题材相似但玩法不同。",
+      "reviewed_at": "2026-11-27T02:03:47.046314+00:00",
+      "title_a": "仓库猎人模拟器",
+      "title_b": "猎人模拟器3"
+    },
+    {
+      "normalized_titles": [
+        "仓库猎人模拟器storagehuntersimulator",
+        "猎人模拟器3"
+      ],
+      "decision": "distinct",
+      "reason": "前者围绕仓库盲拍和典当经营，后者围绕野外狩猎，标题相似但游戏与核心循环不同。",
+      "reviewed_at": "2026-11-27T02:05:44.790691+00:00",
+      "title_a": "仓库猎人模拟器 Storage Hunter Simulator",
+      "title_b": "猎人模拟器3"
+    },
+    {
+      "normalized_titles": [
         "仙剑奇侠传2",
         "仙剑奇侠传3"
       ],
@@ -711,8 +733,8 @@
         "仙剑奇侠传5前传"
       ],
       "decision": "distinct",
-      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
-      "reviewed_at": "2026-11-23T01:30:08.892129+00:00",
+      "reason": "不同编号作品。",
+      "reviewed_at": "2026-11-24T01:27:40.899256+00:00",
       "title_a": "仙剑奇侠传5 前传",
       "title_b": "仙剑奇侠传3"
     },
@@ -799,8 +821,8 @@
         "仙剑奇侠传二"
       ],
       "decision": "distinct",
-      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
-      "reviewed_at": "2026-11-23T01:30:09.022931+00:00",
+      "reason": "不同编号作品。",
+      "reviewed_at": "2026-11-24T01:27:41.004089+00:00",
       "title_a": "仙剑奇侠传5 前传",
       "title_b": "仙剑奇侠传二"
     },
@@ -810,8 +832,8 @@
         "仙剑奇侠传四"
       ],
       "decision": "distinct",
-      "reason": "Gamer520 同步身份复核：根据详情页和游戏身份资料确认",
-      "reviewed_at": "2026-11-23T01:30:08.790758+00:00",
+      "reason": "不同编号作品；五前传是《仙剑奇侠传五》的前传。",
+      "reviewed_at": "2026-11-24T01:27:40.793393+00:00",
       "title_a": "仙剑奇侠传5 前传",
       "title_b": "仙剑奇侠传四"
     },
@@ -873,6 +895,17 @@
     {
       "normalized_titles": [
         "余火守护者emberward",
+        "余烬守卫emberward"
+      ],
+      "decision": "same",
+      "reason": "同为 Emberward，扫描标题是既有条目的另一种中文译名。",
+      "reviewed_at": "2026-11-24T01:27:40.399427+00:00",
+      "title_a": "余烬守卫 EMBERWARD",
+      "title_b": "余火守护者 Emberward"
+    },
+    {
+      "normalized_titles": [
+        "余火守护者emberward",
         "永恒守护者everwarde"
       ],
       "decision": "distinct",
@@ -880,6 +913,17 @@
       "reviewed_at": "2026-08-28T13:17:35.987025+00:00",
       "title_a": "永恒守护者 Everwarde",
       "title_b": "余火守护者 Emberward"
+    },
+    {
+      "normalized_titles": [
+        "你好我们还有场恋爱没谈-番外篇",
+        "你好我们还有场恋爱没谈2"
+      ],
+      "decision": "distinct",
+      "reason": "一款是正统续作，另一款为前作番外篇；剧情设定、角色与场景不同。",
+      "reviewed_at": "2026-11-25T13:27:28.630731+00:00",
+      "title_a": "你好! 我们还有场恋爱没谈2",
+      "title_b": "你好！我们还有场恋爱没谈-番外篇"
     },
     {
       "normalized_titles": [
@@ -993,6 +1037,28 @@
     },
     {
       "normalized_titles": [
+        "侠盗猎车手6完整版",
+        "侠盗猎车手gta4grandtheftautoiv"
+      ],
+      "decision": "distinct",
+      "reason": "《侠盗猎车手6》为系列新作，与第四部作品身份不同。",
+      "reviewed_at": "2026-11-24T01:27:40.299846+00:00",
+      "title_a": "侠盗猎车手6 完整版",
+      "title_b": "侠盗猎车手 GTA4 Grand Theft Auto IV"
+    },
+    {
+      "normalized_titles": [
+        "侠盗猎车手6完整版",
+        "侠盗猎车手v增强版"
+      ],
+      "decision": "distinct",
+      "reason": "《侠盗猎车手6》为系列新作，与第五部作品身份不同。",
+      "reviewed_at": "2026-11-24T01:27:40.186049+00:00",
+      "title_a": "侠盗猎车手6 完整版",
+      "title_b": "侠盗猎车手V 增强版"
+    },
+    {
+      "normalized_titles": [
         "侠盗猎车手gta4",
         "侠盗猎车手v增强版"
       ],
@@ -1056,6 +1122,17 @@
       "reviewed_at": "2026-11-02T02:16:29.045478+00:00",
       "title_a": "天道绘卷 修仙地图模拟器",
       "title_b": "修仙模拟器"
+    },
+    {
+      "normalized_titles": [
+        "偷偷摸摸修个仙",
+        "摸鱼修个仙"
+      ],
+      "decision": "distinct",
+      "reason": "商店页显示前者由 OneForAll 工作室制作，是弟子招募、洞府建造与自动战斗的桌面放置修仙；后者是浪屿峻造的桌面挂机游戏，独立作品。",
+      "reviewed_at": "2026-11-25T13:27:28.871839+00:00",
+      "title_a": "摸鱼修个仙",
+      "title_b": "偷偷摸摸修个仙"
     },
     {
       "normalized_titles": [
@@ -1158,6 +1235,17 @@
     },
     {
       "normalized_titles": [
+        "冥狱战术",
+        "冥狱战术hadeantactics"
+      ],
+      "decision": "same",
+      "reason": "英文副标题 Hadean Tactics 与既有中文标题对应同一款卡组构筑自走棋。",
+      "reviewed_at": "2026-11-29T23:09:41.139365+00:00",
+      "title_a": "冥狱战术 Hadean Tactics",
+      "title_b": "冥狱战术"
+    },
+    {
+      "normalized_titles": [
         "冰汽时代2",
         "冰汽时代frostpunk"
       ],
@@ -1180,6 +1268,28 @@
     },
     {
       "normalized_titles": [
+        "剑盾模拟器sword&shieldsimulator",
+        "盗窃与销赃模拟器steal&sellsimulator"
+      ],
+      "decision": "distinct",
+      "reason": "夜间潜入盗窃并经营销赃商店的模拟器，与剑盾主题模拟器无关。",
+      "reviewed_at": "2026-11-29T23:09:40.946498+00:00",
+      "title_a": "盗窃与销赃模拟器 Steal & Sell Simulator",
+      "title_b": "剑盾模拟器 Sword & Shield Simulator"
+    },
+    {
+      "normalized_titles": [
+        "动物迷城backtothedawn",
+        "动物迷城支持版"
+      ],
+      "decision": "same",
+      "reason": "英文名和越狱剧情均对应《Back to the Dawn》，支持版是同一游戏。",
+      "reviewed_at": "2026-12-03T11:50:59.316423+00:00",
+      "title_a": "动物迷城 Back to the Dawn",
+      "title_b": "动物迷城 支持版"
+    },
+    {
+      "normalized_titles": [
         "勇者斗恶龙vii重制版非虚拟机解压即撸",
         "死亡空间重制版非虚拟机解压即撸"
       ],
@@ -1188,6 +1298,17 @@
       "reviewed_at": "2026-10-14T06:41:23.158109+00:00",
       "title_a": "死亡空间 重制版 非虚拟机 解压即撸",
       "title_b": "勇者斗恶龙VII 重制版 非虚拟机 解压即撸"
+    },
+    {
+      "normalized_titles": [
+        "卡牌仙宗",
+        "卡牌修仙传"
+      ],
+      "decision": "distinct",
+      "reason": "卡牌仙宗以门派建造与弟子经营为核心，卡牌修仙传是个人修炼、卡牌制作和探索；详情循环不同。",
+      "reviewed_at": "2026-11-29T23:09:40.085478+00:00",
+      "title_a": "卡牌仙宗",
+      "title_b": "卡牌修仙传"
     },
     {
       "normalized_titles": [
@@ -1397,6 +1518,17 @@
       "reviewed_at": "2026-11-12T13:57:47.068886+00:00",
       "title_a": "咚奇刚 蕉力全开",
       "title_b": "咚奇刚 蕉力全开 Donkey Kong Bananza"
+    },
+    {
+      "normalized_titles": [
+        "喵喵工厂meowfactory",
+        "喵喵工坊"
+      ],
+      "decision": "distinct",
+      "reason": "喵喵工厂是传送带自动化工厂谜题，喵喵工坊是锻造店经营与冒险者派遣，核心循环不同。",
+      "reviewed_at": "2026-11-29T23:09:40.559357+00:00",
+      "title_a": "喵喵工厂 MeowFactory",
+      "title_b": "喵喵工坊"
     },
     {
       "normalized_titles": [
@@ -1686,6 +1818,17 @@
     },
     {
       "normalized_titles": [
+        "塞尔达传说天空之剑",
+        "塞尔达传说风之杖hd"
+      ],
+      "decision": "distinct",
+      "reason": "风之杖HD与天空之剑是不同的系列作品。",
+      "reviewed_at": "2026-11-29T23:09:40.759304+00:00",
+      "title_a": "塞尔达传说 风之杖HD",
+      "title_b": "塞尔达传说 天空之剑"
+    },
+    {
+      "normalized_titles": [
         "塞尔达传说时之笛重制版thelegendofzeldaocarinaoftime",
         "塞尔达传说旷野之息thelegendofzeldabreathofthewild"
       ],
@@ -1749,6 +1892,127 @@
       "reviewed_at": "2026-11-09T00:52:48.572524+00:00",
       "title_a": "塞尔达传说 王国之泪 The Legend of Zelda: Tears of the Kingdom",
       "title_b": "塞尔达传说 旷野之息 The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说旷野之息thelegendofzeldabreathofthewild",
+        "塞尔达传说风之杖hd"
+      ],
+      "decision": "distinct",
+      "reason": "风之杖HD与旷野之息是不同的系列作品。",
+      "reviewed_at": "2026-11-29T23:09:40.854077+00:00",
+      "title_a": "塞尔达传说 风之杖HD",
+      "title_b": "塞尔达传说 旷野之息 The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达传说王国之泪thelegendofzeldatearsofthekingdom",
+        "塞尔达传说风之杖hd"
+      ],
+      "decision": "distinct",
+      "reason": "风之杖HD是独立的塞尔达作品，与王国之泪不同。",
+      "reviewed_at": "2026-11-29T23:09:40.662396+00:00",
+      "title_a": "塞尔达传说 风之杖HD",
+      "title_b": "塞尔达传说 王国之泪 The Legend of Zelda: Tears of the Kingdom"
+    },
+    {
+      "normalized_titles": [
+        "塞尔达无双封印战纪",
+        "塞尔达无双封印战记"
+      ],
+      "decision": "same",
+      "reason": "两条来源详情都指向 Hyrule Warriors: Age of Imprisonment，仅中文译名末字异体。",
+      "reviewed_at": "2026-11-25T13:27:28.752614+00:00",
+      "title_a": "塞尔达无双 封印战纪",
+      "title_b": "塞尔达无双 封印战记"
+    },
+    {
+      "normalized_titles": [
+        "增量掠夺者incraiders",
+        "裂隙掠夺者riftraiders"
+      ],
+      "decision": "distinct",
+      "reason": "前者为街机风飞船射击增量游戏，后者为带战棋小队和撤退选择的战术Roguelike。",
+      "reviewed_at": "2026-11-25T13:27:29.460490+00:00",
+      "title_a": "增量掠夺者 Incraiders",
+      "title_b": "裂隙掠夺者 Rift Raiders"
+    },
+    {
+      "normalized_titles": [
+        "增量无限incrementalinfinity",
+        "摔倒致富incrementalpainprofit"
+      ],
+      "decision": "distinct",
+      "reason": "两者是独立游戏：前者以碰撞经营棋盘和自动收币为核心，后者以程序技能树和增量重置为核心。",
+      "reviewed_at": "2026-11-27T02:05:44.885700+00:00",
+      "title_a": "摔倒致富 Incremental Pain Profit",
+      "title_b": "增量无限 Incremental Infinity"
+    },
+    {
+      "normalized_titles": [
+        "多元幸存者",
+        "宠物幸存者petssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "本作是带随机装备词缀的单人刷宝割草游戏，与宠物主题幸存者是不同作品。",
+      "reviewed_at": "2026-11-29T23:09:40.182365+00:00",
+      "title_a": "多元幸存者",
+      "title_b": "宠物幸存者 Pets Survivors"
+    },
+    {
+      "normalized_titles": [
+        "多元幸存者",
+        "审判幸存者trialssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "本作与审判幸存者为不同英文标题和作品条目，玩法描述也不同。",
+      "reviewed_at": "2026-11-29T23:09:40.276635+00:00",
+      "title_a": "多元幸存者",
+      "title_b": "审判幸存者 Trials Survivors"
+    },
+    {
+      "normalized_titles": [
+        "多元幸存者",
+        "遗迹之门幸存者ruinsgatesurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "本作与遗迹之门幸存者为不同作品，名称和条目各异。",
+      "reviewed_at": "2026-11-29T23:09:40.370164+00:00",
+      "title_a": "多元幸存者",
+      "title_b": "遗迹之门 幸存者 RuiNsGate Survivors"
+    },
+    {
+      "normalized_titles": [
+        "多元幸存者diversesurvivors",
+        "宠物幸存者petssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "Diverse Survivors 是单人俯视角刷宝割草作品，与宠物主题作品不同。",
+      "reviewed_at": "2026-11-29T23:19:41.589771+00:00",
+      "title_a": "多元幸存者 Diverse survivors",
+      "title_b": "宠物幸存者 Pets Survivors"
+    },
+    {
+      "normalized_titles": [
+        "多元幸存者diversesurvivors",
+        "审判幸存者trialssurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "Diverse Survivors 与 Trials Survivors 为不同作品，英文标题和玩法条目均不同。",
+      "reviewed_at": "2026-11-29T23:19:41.683765+00:00",
+      "title_a": "多元幸存者 Diverse survivors",
+      "title_b": "审判幸存者 Trials Survivors"
+    },
+    {
+      "normalized_titles": [
+        "多元幸存者diversesurvivors",
+        "遗迹之门幸存者ruinsgatesurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "Diverse Survivors 与 RuiNsGate Survivors 是不同作品，标题和来源记录不同。",
+      "reviewed_at": "2026-11-29T23:19:41.776659+00:00",
+      "title_a": "多元幸存者 Diverse survivors",
+      "title_b": "遗迹之门 幸存者 RuiNsGate Survivors"
     },
     {
       "normalized_titles": [
@@ -2181,6 +2445,39 @@
     },
     {
       "normalized_titles": [
+        "小小疑案温馨侦探游戏littleproblemsacozydetective",
+        "小小麻烦温馨侦探游戏littleproblems"
+      ],
+      "decision": "same",
+      "reason": "英文正式名、角色和日常推理内容均对应同一款《Little Problems》。",
+      "reviewed_at": "2026-12-03T11:50:59.528104+00:00",
+      "title_a": "小小疑案 温馨侦探游戏 Little Problems A Cozy Detective",
+      "title_b": "小小麻烦 温馨侦探游戏 Little Problems"
+    },
+    {
+      "normalized_titles": [
+        "小小疑案温馨侦探游戏littleproblemsacozydetective",
+        "小小麻烦温馨侦探游戏littleproblemsacozydetectivegame"
+      ],
+      "decision": "same",
+      "reason": "英文名与日常小误会、舒适侦探玩法描述一致，是同一款游戏的 Switch 来源页。",
+      "reviewed_at": "2026-12-03T12:07:10.208113+00:00",
+      "title_a": "小小麻烦 温馨侦探游戏 Little Problems: A Cozy Detective Game",
+      "title_b": "小小疑案 温馨侦探游戏 Little Problems A Cozy Detective"
+    },
+    {
+      "normalized_titles": [
+        "小猫咪大城市",
+        "小猫咪大城市littlekittybigcity"
+      ],
+      "decision": "same",
+      "reason": "两条详情均为在城市中扮演猫咪、寻找回家路并与动物互动的同一款游戏。",
+      "reviewed_at": "2026-12-03T12:07:10.103792+00:00",
+      "title_a": "小猫咪大城市",
+      "title_b": "小猫咪大城市 Little Kitty, Big City"
+    },
+    {
+      "normalized_titles": [
         "展翅翱翔",
         "展翅翱翔wingspan"
       ],
@@ -2369,6 +2666,17 @@
     {
       "normalized_titles": [
         "异度之刃2",
+        "异度之刃3"
+      ],
+      "decision": "distinct",
+      "reason": "系列编号和剧情作品不同。",
+      "reviewed_at": "2026-12-03T11:50:58.811127+00:00",
+      "title_a": "异度之刃3",
+      "title_b": "异度之刃2"
+    },
+    {
+      "normalized_titles": [
+        "异度之刃2",
         "异度之刃决定版"
       ],
       "decision": "distinct",
@@ -2394,10 +2702,21 @@
         "异度之刃3国语配音版"
       ],
       "decision": "same",
-      "reason": "系列编号与游戏内容均确认是同一款《异度之刃3》，扫描条目是另一版本。",
-      "reviewed_at": "2026-11-13T04:53:52.215599+00:00",
+      "reason": "系列编号和游戏内容相符，仅为不同版本。",
+      "reviewed_at": "2026-12-03T11:50:58.712806+00:00",
       "title_a": "异度之刃3",
       "title_b": "异度之刃3 国语配音版"
+    },
+    {
+      "normalized_titles": [
+        "异度之刃3",
+        "异度之刃决定版xenobladechroniclesde"
+      ],
+      "decision": "distinct",
+      "reason": "一款是第三作，一款是初代决定版。",
+      "reviewed_at": "2026-12-03T11:50:58.910710+00:00",
+      "title_a": "异度之刃3",
+      "title_b": "异度之刃 决定版 Xenoblade Chronicles DE"
     },
     {
       "normalized_titles": [
@@ -2467,6 +2786,72 @@
     },
     {
       "normalized_titles": [
+        "忍者龙剑传2",
+        "忍者龙剑传3"
+      ],
+      "decision": "distinct",
+      "reason": "不同编号的正传作品。",
+      "reviewed_at": "2026-11-24T01:27:40.497353+00:00",
+      "title_a": "忍者龙剑传2",
+      "title_b": "忍者龙剑传3"
+    },
+    {
+      "normalized_titles": [
+        "忍者龙剑传2",
+        "忍者龙剑传西格玛1"
+      ],
+      "decision": "distinct",
+      "reason": "《忍者龙剑传2》与《忍者龙剑传：西格玛1》是不同作品。",
+      "reviewed_at": "2026-11-24T01:27:40.692750+00:00",
+      "title_a": "忍者龙剑传2",
+      "title_b": "忍者龙剑传：西格玛1"
+    },
+    {
+      "normalized_titles": [
+        "忍者龙剑传2",
+        "忍者龙剑坛2"
+      ],
+      "decision": "distinct",
+      "reason": "扫描详情确认是 Xbox 360 版 Ninja Gaiden II；既有条目为另一款复古横版游戏。",
+      "reviewed_at": "2026-11-24T01:27:40.596144+00:00",
+      "title_a": "忍者龙剑传2",
+      "title_b": "忍者龙剑坛2"
+    },
+    {
+      "normalized_titles": [
+        "忍者龙剑传2ninjagaidenii",
+        "忍者龙剑传3"
+      ],
+      "decision": "distinct",
+      "reason": "不同编号的正传作品。",
+      "reviewed_at": "2026-11-24T01:30:17.681329+00:00",
+      "title_a": "忍者龙剑传2 Ninja Gaiden II",
+      "title_b": "忍者龙剑传3"
+    },
+    {
+      "normalized_titles": [
+        "忍者龙剑传2ninjagaidenii",
+        "忍者龙剑传西格玛1"
+      ],
+      "decision": "distinct",
+      "reason": "不同作品。",
+      "reviewed_at": "2026-11-24T01:30:17.903342+00:00",
+      "title_a": "忍者龙剑传2 Ninja Gaiden II",
+      "title_b": "忍者龙剑传：西格玛1"
+    },
+    {
+      "normalized_titles": [
+        "忍者龙剑传2ninjagaidenii",
+        "忍者龙剑坛2"
+      ],
+      "decision": "distinct",
+      "reason": "最终规范名对应 Xbox 360 版 Ninja Gaiden II；既有条目为另一款复古横版游戏。",
+      "reviewed_at": "2026-11-24T01:30:17.800432+00:00",
+      "title_a": "忍者龙剑传2 Ninja Gaiden II",
+      "title_b": "忍者龙剑坛2"
+    },
+    {
+      "normalized_titles": [
         "忍者龙剑传3",
         "忍者龙剑传西格玛1"
       ],
@@ -2486,6 +2871,17 @@
       "reviewed_at": "2026-08-23T11:07:29.181643+00:00",
       "title_a": "忍者龙剑传3",
       "title_b": "忍者龙剑坛2"
+    },
+    {
+      "normalized_titles": [
+        "怪物火车2monstertrain2",
+        "怪物火车2支持者版"
+      ],
+      "decision": "same",
+      "reason": "同一续作的支持者版本与普通版本。",
+      "reviewed_at": "2026-12-03T11:50:59.214544+00:00",
+      "title_a": "怪物火车2 支持者版",
+      "title_b": "怪物火车2 Monster Train 2"
     },
     {
       "normalized_titles": [
@@ -2541,6 +2937,17 @@
       "reviewed_at": "2026-11-23T01:30:10.742073+00:00",
       "title_a": "恐惧里程 Dreadmiles",
       "title_b": "恐惧试炼 Dread Trials"
+    },
+    {
+      "normalized_titles": [
+        "恶魔城绝望的和声",
+        "恶魔城绝望的和声castlevaniaharmonyofdespair"
+      ],
+      "decision": "same",
+      "reason": "中英文名与游戏身份一致；扫描条目是既有作品的 Switch 移植来源。",
+      "reviewed_at": "2026-11-24T01:27:41.103085+00:00",
+      "title_a": "恶魔城 绝望的和声",
+      "title_b": "恶魔城：绝望的和声 Castlevania: Harmony of Despair"
     },
     {
       "normalized_titles": [
@@ -2643,6 +3050,17 @@
     },
     {
       "normalized_titles": [
+        "战车幸存者尸潮狂飙battlecarsurvivors",
+        "战锤幸存者warhammersurvivors"
+      ],
+      "decision": "distinct",
+      "reason": "前者是驾驶改装战车的幸存者类游戏，后者为战锤题材逆弹幕幸存者游戏。",
+      "reviewed_at": "2026-11-25T13:27:29.219994+00:00",
+      "title_a": "战车幸存者 尸潮狂飙 Battlecar Survivors",
+      "title_b": "战锤幸存者 Warhammer Survivors"
+    },
+    {
+      "normalized_titles": [
         "战锤40000战区",
         "战锤40000星际战士2"
       ],
@@ -2662,6 +3080,17 @@
       "reviewed_at": "2026-07-24T13:13:29.270115+00:00",
       "title_a": "战锤40000 战区",
       "title_b": "战锤40K：行商浪人 (Warhammer 40,000: Rogue Trader)"
+    },
+    {
+      "normalized_titles": [
+        "战锤40k战争黎明4",
+        "战锤40k战争黎明终极版"
+      ],
+      "decision": "distinct",
+      "reason": "系列编号为4且为后续独立作品；终极版是前作合集。",
+      "reviewed_at": "2026-12-03T11:50:57.835644+00:00",
+      "title_a": "战锤40K 战争黎明4",
+      "title_b": "战锤40K：战争黎明 终极版"
     },
     {
       "normalized_titles": [
@@ -2717,6 +3146,17 @@
       "reviewed_at": "2026-11-11T09:21:37.696376+00:00",
       "title_a": "荒暗之地 Wilderdark",
       "title_b": "拾荒之地"
+    },
+    {
+      "normalized_titles": [
+        "挂机伏魔录",
+        "挂机魔王"
+      ],
+      "decision": "distinct",
+      "reason": "前者以五人侠客队伍和武学搭配为主，后者为暗黑式自动刷宝；并非同作。",
+      "reviewed_at": "2026-11-29T23:09:40.466019+00:00",
+      "title_a": "挂机伏魔录",
+      "title_b": "挂机魔王"
     },
     {
       "normalized_titles": [
@@ -2871,6 +3311,17 @@
       "reviewed_at": "2026-11-23T01:30:11.069171+00:00",
       "title_a": "斯普拉遁3",
       "title_b": "斯普拉遁 涂击队"
+    },
+    {
+      "normalized_titles": [
+        "星之卡比探索发现",
+        "星之卡比探索发现+星耀世界"
+      ],
+      "decision": "same",
+      "reason": "详情明确为《星之卡比 探索发现》本体加星耀世界内容，属于同一游戏及其扩展内容。",
+      "reviewed_at": "2026-12-03T11:50:57.732002+00:00",
+      "title_a": "星之卡比 探索发现+星耀世界",
+      "title_b": "星之卡比 探索发现"
     },
     {
       "normalized_titles": [
@@ -3047,6 +3498,50 @@
       "reviewed_at": "2026-10-23T09:46:13.808906+00:00",
       "title_a": "最后的守护者 The Last Guardian",
       "title_b": "最后的守护者（The Last Caretaker）"
+    },
+    {
+      "normalized_titles": [
+        "最后的守护者thelastguardian",
+        "最后的小队thelastsquad"
+      ],
+      "decision": "distinct",
+      "reason": "英文名、类型和游戏内容不同。",
+      "reviewed_at": "2026-12-03T11:50:57.933300+00:00",
+      "title_a": "最后的小队 The Last Squad",
+      "title_b": "最后的守护者 The Last Guardian"
+    },
+    {
+      "normalized_titles": [
+        "最后的小队thelastsquad",
+        "最后的星舰thelaststarship"
+      ],
+      "decision": "distinct",
+      "reason": "英文名和玩法类型不同。",
+      "reviewed_at": "2026-12-03T11:50:58.130238+00:00",
+      "title_a": "最后的小队 The Last Squad",
+      "title_b": "最后的星舰 The Last Starship"
+    },
+    {
+      "normalized_titles": [
+        "最后的小队thelastsquad",
+        "最后车队"
+      ],
+      "decision": "distinct",
+      "reason": "前者为三人小队卡组构筑策略，后者为不同作品。",
+      "reviewed_at": "2026-12-03T11:50:58.029193+00:00",
+      "title_a": "最后的小队 The Last Squad",
+      "title_b": "最后车队"
+    },
+    {
+      "normalized_titles": [
+        "最后的小队thelastsquad",
+        "最终夺回小分队thelastsalvagesquad"
+      ],
+      "decision": "distinct",
+      "reason": "前者为单人2.5D科幻FPS，后者为三人小队卡牌构筑肉鸽，核心玩法与作品身份均不同。",
+      "reviewed_at": "2026-12-03T12:07:10.312667+00:00",
+      "title_a": "最终夺回小分队 TheLastSalvageSquad",
+      "title_b": "最后的小队 The Last Squad"
     },
     {
       "normalized_titles": [
@@ -3336,6 +3831,17 @@
     },
     {
       "normalized_titles": [
+        "村民集结村庄保卫战rallyvillagedefense",
+        "琥珀之境村庄保卫战amberfallvillagedefense"
+      ],
+      "decision": "distinct",
+      "reason": "开发者、正式英文名和商店页面各自独立，玩法虽同为村庄防守但不是同作。",
+      "reviewed_at": "2026-12-03T11:50:58.520056+00:00",
+      "title_a": "琥珀之境 村庄保卫战 Amberfall Village Defense",
+      "title_b": "村民集结 村庄保卫战 Rally: Village Defense"
+    },
+    {
+      "normalized_titles": [
         "极限竞速地平线1",
         "极限竞速地平线6"
       ],
@@ -3388,6 +3894,28 @@
       "reviewed_at": "2026-09-14T15:12:07.538215+00:00",
       "title_a": "模拟农场26 Farming Simulator 26",
       "title_b": "模拟农场25"
+    },
+    {
+      "normalized_titles": [
+        "橙色季节orangeseason",
+        "维京劫掠季raidingseason"
+      ],
+      "decision": "distinct",
+      "reason": "前者为维京六角格回合制战术RPG，后者为农场生活模拟游戏。",
+      "reviewed_at": "2026-11-25T13:27:29.333904+00:00",
+      "title_a": "维京劫掠季 Raiding Season",
+      "title_b": "橙色季节 Orange Season"
+    },
+    {
+      "normalized_titles": [
+        "武侠幸存者",
+        "群侠传幸存者"
+      ],
+      "decision": "distinct",
+      "reason": "详情玩法、开发作品身份与名称不同，属独立作品。",
+      "reviewed_at": "2026-12-03T11:50:59.012494+00:00",
+      "title_a": "武侠幸存者",
+      "title_b": "群侠传 幸存者"
     },
     {
       "normalized_titles": [
@@ -3531,6 +4059,17 @@
       "reviewed_at": "2026-09-02T07:34:21.978462+00:00",
       "title_a": "龙之信条2 白金版",
       "title_b": "沉没之城2 白金版"
+    },
+    {
+      "normalized_titles": [
+        "沙龙模拟器saloonsimulator",
+        "盗窃与销赃模拟器steal&sellsimulator"
+      ],
+      "decision": "distinct",
+      "reason": "盗窃销赃循环与经营沙龙的游戏为不同作品。",
+      "reviewed_at": "2026-11-29T23:09:41.043599+00:00",
+      "title_a": "盗窃与销赃模拟器 Steal & Sell Simulator",
+      "title_b": "沙龙模拟器 Saloon Simulator"
     },
     {
       "normalized_titles": [
@@ -3688,6 +4227,50 @@
     },
     {
       "normalized_titles": [
+        "火焰纹章无双",
+        "火焰纹章无双风花雪月"
+      ],
+      "decision": "distinct",
+      "reason": "本作是《火焰纹章无双》，与后续独立作品《风花雪月》无双不同。",
+      "reviewed_at": "2026-12-03T11:50:58.228923+00:00",
+      "title_a": "火焰纹章 无双",
+      "title_b": "火焰纹章 无双 风花雪月"
+    },
+    {
+      "normalized_titles": [
+        "火焰纹章无双",
+        "火焰纹章结合fireemblemengage"
+      ],
+      "decision": "distinct",
+      "reason": "一个是无双动作作品，一个是《火焰纹章 结合》，系列不同作品。",
+      "reviewed_at": "2026-12-03T11:50:58.326346+00:00",
+      "title_a": "火焰纹章 无双",
+      "title_b": "火焰纹章 结合 Fire Emblem Engage"
+    },
+    {
+      "normalized_titles": [
+        "火焰纹章无双fireemblemwarriors",
+        "火焰纹章无双风花雪月"
+      ],
+      "decision": "distinct",
+      "reason": "《火焰纹章无双》与《风花雪月》无双是不同作品。",
+      "reviewed_at": "2026-12-03T11:54:42.401766+00:00",
+      "title_a": "火焰纹章 无双 Fire Emblem Warriors",
+      "title_b": "火焰纹章 无双 风花雪月"
+    },
+    {
+      "normalized_titles": [
+        "火焰纹章无双fireemblemwarriors",
+        "火焰纹章结合fireemblemengage"
+      ],
+      "decision": "distinct",
+      "reason": "无双动作作品与《火焰纹章 结合》是不同系列作品。",
+      "reviewed_at": "2026-12-03T11:54:57.188367+00:00",
+      "title_a": "火焰纹章 无双 Fire Emblem Warriors",
+      "title_b": "火焰纹章 结合 Fire Emblem Engage"
+    },
+    {
+      "normalized_titles": [
         "火焰纹章无双风花雪月",
         "火焰纹章风花雪月"
       ],
@@ -3798,6 +4381,17 @@
     },
     {
       "normalized_titles": [
+        "猎户座之蓝",
+        "猎户座之蓝orionblue"
+      ],
+      "decision": "same",
+      "reason": "两个来源页是同一款《Orion Blue》的重复版本条目。",
+      "reviewed_at": "2026-12-03T11:50:59.421542+00:00",
+      "title_a": "猎户座之蓝 Orion Blue",
+      "title_b": "猎户座之蓝"
+    },
+    {
+      "normalized_titles": [
         "王之凝视",
         "王之凝视thekingiswatching"
       ],
@@ -3897,6 +4491,17 @@
     },
     {
       "normalized_titles": [
+        "电锯甜心重制lollipopchainsawrepop",
+        "电锯甜心重制repop"
+      ],
+      "decision": "same",
+      "reason": "英文正式名、剧情与重制版版本号相符，是同一款《电锯甜心 RePOP》。",
+      "reviewed_at": "2026-12-03T11:50:58.617029+00:00",
+      "title_a": "电锯甜心 重制(RePOP)",
+      "title_b": "电锯甜心 重制 Lollipop Chainsaw RePOP"
+    },
+    {
+      "normalized_titles": [
         "真・三国无双起源",
         "真三国无双8帝国"
       ],
@@ -3905,6 +4510,17 @@
       "reviewed_at": "2026-08-03T11:18:25.257790+00:00",
       "title_a": "真三国无双8 帝国",
       "title_b": "真・三国无双 起源"
+    },
+    {
+      "normalized_titles": [
+        "碎光者raybreaker",
+        "虫群粉碎者swarmbreaker"
+      ],
+      "decision": "distinct",
+      "reason": "前者为双摇杆射击刷宝构筑，后者为虫群物理模拟塔防，玩法和英文名均不同。",
+      "reviewed_at": "2026-11-25T13:27:29.099979+00:00",
+      "title_a": "碎光者 RAYBREAKER",
+      "title_b": "虫群粉碎者 Swarmbreaker"
     },
     {
       "normalized_titles": [
@@ -4172,6 +4788,83 @@
     },
     {
       "normalized_titles": [
+        "超级马力欧3d世界+狂怒世界",
+        "超级马力欧rpgsupermariorpg"
+      ],
+      "decision": "distinct",
+      "reason": "一个是3D平台动作合集，另一个是角色扮演作品。",
+      "reviewed_at": "2026-12-03T11:50:58.423804+00:00",
+      "title_a": "超级马力欧3D世界+狂怒世界",
+      "title_b": "超级马力欧RPG Super Mario RPG"
+    },
+    {
+      "normalized_titles": [
+        "超级马力欧rpg",
+        "超级马力欧兄弟35supermariobros35"
+      ],
+      "decision": "distinct",
+      "reason": "前者是带动作指令的传统回合制RPG，后者是限时多人竞赛型生存平台游戏，玩法与产品均不同。",
+      "reviewed_at": "2026-11-27T02:03:46.848628+00:00",
+      "title_a": "超级马力欧RPG",
+      "title_b": "超级马力欧兄弟35 Super Mario Bros. 35"
+    },
+    {
+      "normalized_titles": [
+        "超级马力欧rpg",
+        "超级马力欧兄弟惊奇增强版+同游铃铃公园"
+      ],
+      "decision": "distinct",
+      "reason": "前者是回合制RPG，后者是横版动作平台游戏，主玩法与系列形态不同。",
+      "reviewed_at": "2026-11-27T02:03:46.949333+00:00",
+      "title_a": "超级马力欧RPG",
+      "title_b": "超级马力欧兄弟 惊奇 增强版+同游铃铃公园"
+    },
+    {
+      "normalized_titles": [
+        "超级马力欧rpgsupermariorpg",
+        "超级马力欧兄弟35supermariobros35"
+      ],
+      "decision": "distinct",
+      "reason": "《超级马力欧RPG》是回合制角色扮演，《超级马力欧兄弟35》是限时多人竞技平台游戏，玩法类型不同。",
+      "reviewed_at": "2026-11-27T02:05:44.595966+00:00",
+      "title_a": "超级马力欧RPG Super Mario RPG",
+      "title_b": "超级马力欧兄弟35 Super Mario Bros. 35"
+    },
+    {
+      "normalized_titles": [
+        "超级马力欧rpgsupermariorpg",
+        "超级马力欧兄弟惊奇增强版+同游铃铃公园"
+      ],
+      "decision": "distinct",
+      "reason": "《超级马力欧RPG》是回合制角色扮演，《超级马力欧兄弟 惊奇》是横版动作平台游戏，玩法类型不同。",
+      "reviewed_at": "2026-11-27T02:05:44.694768+00:00",
+      "title_a": "超级马力欧RPG Super Mario RPG",
+      "title_b": "超级马力欧兄弟 惊奇 增强版+同游铃铃公园"
+    },
+    {
+      "normalized_titles": [
+        "超级马力欧rpgsupermariorpg",
+        "超级马力欧派对空前盛会"
+      ],
+      "decision": "distinct",
+      "reason": "派对系列作品与角色扮演作品不同。",
+      "reviewed_at": "2026-12-03T11:50:59.112911+00:00",
+      "title_a": "超级马力欧派对 空前盛会",
+      "title_b": "超级马力欧RPG Super Mario RPG"
+    },
+    {
+      "normalized_titles": [
+        "超级马力欧rpgsupermariorpg",
+        "超级马力欧派对空前盛会supermariopartyjamboree"
+      ],
+      "decision": "distinct",
+      "reason": "派对系列作品与角色扮演作品不同。",
+      "reviewed_at": "2026-12-03T11:54:57.292824+00:00",
+      "title_a": "超级马力欧派对 空前盛会 Super Mario Party Jamboree",
+      "title_b": "超级马力欧RPG Super Mario RPG"
+    },
+    {
+      "normalized_titles": [
         "超级马里奥兄弟惊奇",
         "超级马里奥赛车supermariokart"
       ],
@@ -4304,6 +4997,17 @@
     },
     {
       "normalized_titles": [
+        "远古王国ancientkingdoms",
+        "魔法王国magickingdom"
+      ],
+      "decision": "distinct",
+      "reason": "前者是资源采集、半自动战斗与塔防肉鸽；后者是复古像素风、类MMORPG的职业RPG，描述和循环不同。",
+      "reviewed_at": "2026-12-03T12:07:10.517295+00:00",
+      "title_a": "魔法王国 MagicKingdom",
+      "title_b": "远古王国 Ancient Kingdoms"
+    },
+    {
+      "normalized_titles": [
         "迪士尼梦幻星谷disneydreamlightvalley",
         "迪士尼梦幻星谷奇幻版"
       ],
@@ -4326,6 +5030,17 @@
     },
     {
       "normalized_titles": [
+        "都市天际线",
+        "都市天际线2"
+      ],
+      "decision": "distinct",
+      "reason": "详情分别对应 Cities: Skylines 与 Cities: Skylines II 两代独立作品。",
+      "reviewed_at": "2026-11-25T13:27:28.988940+00:00",
+      "title_a": "都市 天际线",
+      "title_b": "都市：天际线2"
+    },
+    {
+      "normalized_titles": [
         "量子猛兽quantum",
         "量子猛兽quantumbeast"
       ],
@@ -4334,6 +5049,17 @@
       "reviewed_at": "2026-09-07T07:52:46.895797+00:00",
       "title_a": "量子猛兽 Quantum",
       "title_b": "量子猛兽 Quantum Beast"
+    },
+    {
+      "normalized_titles": [
+        "钢铁之伞steelumbrella",
+        "钢铁之种steelseed"
+      ],
+      "decision": "distinct",
+      "reason": "前者是卫星地图上的实时防空策略，后者是第三人称动作潜行游戏；玩法和正式英文名不同。",
+      "reviewed_at": "2026-12-03T12:07:10.414456+00:00",
+      "title_a": "钢铁之伞 Steel Umbrella",
+      "title_b": "钢铁之种 Steel Seed"
     },
     {
       "normalized_titles": [
