@@ -1,99 +1,30 @@
-# Personal Website (Astro + Markdown)
+# Papergrid
 
-## 视觉设计稿
+用 Astro 和 Markdown 搭建的个人网站，收录散文、摘录和独立游戏作品。
 
-在浏览器中打开 [Papergrid HTML 原型](docs/design/papergrid-prototype.html)，可预览首页、散文／摘录／游戏分类页以及两种正文排版。原型用于指导站点的视觉实现，正式站点由 Astro 构建。
+[正式网站](https://guopanqi.github.io/personal-website/) · [视觉设计稿](docs/design/papergrid-prototype.html)
 
-## Run
+## 设计与排版
+
+- **页面布局**沿用视觉稿的纸张底色、居中窄栏和小栏目标题。文章整行可点击，日期靠右，游戏用紧凑的缩略图卡片。
+- **中文正文**用 Heti 排版，保留网站自己的阅读宽度、行高和单条常驻链接下划线。 [Heti](https://github.com/sivan/heti)
+- **换行**沿用在 Obsidian 里的写法。Markdown 中按一次回车，网页上也会换行，空行仍然分段。 [remark-breaks](https://github.com/remarkjs/remark-breaks)
+- **表格和脚注**使用 Astro 内置的 GitHub 风格 Markdown 支持。 [Astro Markdown 文档](https://docs.astro.build/en/guides/markdown-content/)
+
+## 本地预览
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Build
+## 更新内容
 
-```bash
-npm run build
-npm run preview
-```
+- **散文和摘录**放进 `src/content/posts/散文/` 或 `src/content/posts/摘录/`。默认用文件名作标题，需要副标题时在 Markdown 开头加 `summary`。配图用相对路径。
+- **游戏**放进 `src/content/games/`，可参考[《逃往南方》](src/content/games/逃往南方.md)的写法。
 
-## Deploy to GitHub Pages
+推送到 `main` 后，GitHub Actions 会自动构建并发布到 GitHub Pages。本地运行 `npm run build` 可以检查构建。
 
-This repo includes workflow: `.github/workflows/deploy.yml`.
+## 第三方许可证
 
-1. Push all source files to GitHub (do not upload `dist`).
-2. In GitHub repo settings:
-   - `Settings` -> `Pages`
-   - `Source` = `GitHub Actions`
-3. Push to `main` branch, workflow will deploy automatically.
-
-## Add a post (no frontmatter)
-
-1. Create one markdown file under `src/content/posts/`:
-
-```text
-src/content/posts/今天的随笔.md
-```
-
-2. Write content directly, no metadata block required.
-
-3. If you need images, create a folder and reference with relative path:
-
-```text
-src/content/posts/今天的随笔/paper-note.svg
-```
-
-```md
-![示例图](./今天的随笔/paper-note.svg)
-```
-
-## Optional post metadata
-
-Posts use the filename as the title and the source file date by default. Add a Markdown frontmatter block only when a post needs a custom `title`, `date`, or `summary`. The optional `summary` is used as the subtitle.
-
-## Markdown extensions vs Obsidian
-
-This site uses custom remark plugins that differs from standard CommonMark:
-
-| Feature | Syntax | Standard | This site |
-|---|---|---|---|
-| **Line breaks** | Single newline | Merged into space | `<br>` via `remark-breaks` |
-| **Paragraph** | Blank line | `<p>` | `<p>` |
-
-**Not supported** (Obsidian syntaxes that won't work here):
-
-| Syntax | Example | What to use instead |
-|---|---|---|
-| Internal links | `[[文件名]]` | Standard markdown links |
-| Callouts | `> [!note]` | Plain `>` blockquote |
-| Comments | `%%注释%%` | Remove or keep as invisible text |
-| Embedded images | `![[图.png]]` | `![](path)` |
-
-## Footnotes in Markdown
-
-Use standard GFM footnotes (already enabled):
-
-```md
-这是一个尾注示例[^1]。
-
-[^1]: 这是尾注内容，可点击跳转与返回。
-```
-
-## Add a game
-
-Create file `src/content/games/<slug>.md` with:
-
-```yaml
-title: "Game Name"
-href: "https://example.com"
-summary: "short description"
-cover: "/images/games/cover.png"
-date: 2026-03-16
-```
-
-## Custom remark plugins (from Obsidian)
-
-以下语法移植自 Obsidian，写文章时可以直接使用：
-
-- **单换行折行** — 直接换行即可，不需要行尾空格
+Astro、Heti、remark-breaks 和 Astro 内置的 remark-gfm 均采用 MIT 许可证。随网站发布的 Heti 样式附有[原版权与许可证声明](public/third-party-notices.txt)。
