@@ -1,0 +1,35 @@
+---
+import 'heti/umd/heti.min.css';
+import { render } from 'astro:content';
+import BaseLayout from './BaseLayout.astro';
+import { withBase } from '../lib/base';
+import { formatMonth } from '../lib/date';
+import type { SitePost } from '../lib/posts';
+
+interface Props {
+  post: SitePost;
+  section: 'writing' | 'excerpts';
+}
+
+const { post, section } = Astro.props;
+const label = section === 'writing' ? '散文' : '摘录';
+const categoryHref = withBase(`/${section}/`);
+const { Content } = await render(post.entry);
+---
+
+<BaseLayout title={post.title}>
+  <div class="article-wrap">
+    <p class="article-kicker"><a href={categoryHref}>← {label}</a></p>
+    <article class="heti cn-prose">
+      <header>
+        <h1>{post.title}</h1>
+        {post.summary && <p class="article-summary">{post.summary}</p>}
+        <time class="article-date" datetime={formatMonth(post.date)}>{formatMonth(post.date)}</time>
+      </header>
+      <Content />
+    </article>
+    <nav class="article-footer-nav" aria-label="文章导航">
+      <a href={categoryHref}>← 返回{label}目录</a>
+    </nav>
+  </div>
+</BaseLayout>

@@ -1,7 +1,5 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { withBase } from '../../lib/base';
-import { formatDate } from '../../lib/date';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
 import { getPostsBySection } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -13,27 +11,6 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await post.entry.render();
 ---
 
-<BaseLayout title={post.title}>
-  <article class="article">
-    <header>
-      <h1>{post.title}</h1>
-      <p class="muted article-date">
-        <time datetime={post.date.toISOString()}>
-          {formatDate(post.date)}
-        </time>
-      </p>
-      <p class="article-summary">{post.summary}</p>
-    </header>
-
-    <div class="space"></div>
-
-    <Content />
-
-    <div class="space"></div>
-
-    <a href={withBase('/writing')} class="article-index-link">Back to 散文</a>
-  </article>
-</BaseLayout>
+<ArticleLayout post={post} section="writing" />

@@ -1,0 +1,28 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  games: CollectionEntry<'games'>[];
+}
+
+const { games } = Astro.props;
+---
+
+<div class="game-list">
+  {games.map(({ data: game }) => (
+    <a class="game-card" href={game.href} target="_blank" rel="noopener noreferrer">
+      <img
+        src={game.cover.src}
+        width={game.cover.width}
+        height={game.cover.height}
+        loading="lazy"
+        alt=""
+      />
+      <span class="game-card-copy">
+        <strong class="game-card-title">{game.title}</strong>
+        {game.summary && <span class="entry-note">{game.summary}</span>}
+        <span class="game-card-link">{new URL(game.href).hostname === 'taptap.cn' ? '在 TapTap 查看' : '查看作品'} ↗</span>
+      </span>
+    </a>
+  ))}
+</div>

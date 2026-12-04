@@ -10,8 +10,7 @@
   },
   "dependencies": {
     "astro": "^5.13.8",
-    "remark-breaks": "^4.0.0",
-    "remark-gfm": "^4.0.1",
-    "remark-highlight-mark": "^1.4.0"
+    "heti": "^0.9.6",
+    "remark-breaks": "^4.0.0"
   }
 }

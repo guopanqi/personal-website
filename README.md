@@ -1,5 +1,9 @@
 # Personal Website (Astro + Markdown)
 
+## 视觉设计稿
+
+在浏览器中打开 [Papergrid HTML 原型](docs/design/papergrid-prototype.html)，可预览首页、散文／摘录／游戏分类页以及两种正文排版。原型用于指导站点的视觉实现，正式站点由 Astro 构建。
+
 ## Run
 
 ```bash
@@ -44,28 +48,9 @@ src/content/posts/今天的随笔/paper-note.svg
 ![示例图](./今天的随笔/paper-note.svg)
 ```
 
-## Post metadata overrides
+## Optional post metadata
 
-Use `src/content/posts-meta.json` to override any default metadata.
-
-Defaults:
-
-- `title`: filename (without `.md`)
-- `date`: file creation time (fallback to modify time)
-- `summary`: hidden by default (only shown when configured)
-- `featured`: `false`
-- `tags`: `[]`
-
-Override example:
-
-```json
-{
-  "今天的随笔": {
-    "featured": true,
-    "summary": "这是一篇置顶文章"
-  }
-}
-```
+Posts use the filename as the title and the source file date by default. Add a Markdown frontmatter block only when a post needs a custom `title`, `date`, or `summary`. The optional `summary` is used as the subtitle.
 
 ## Markdown extensions vs Obsidian
 
@@ -75,8 +60,6 @@ This site uses custom remark plugins that differs from standard CommonMark:
 |---|---|---|---|
 | **Line breaks** | Single newline | Merged into space | `<br>` via `remark-breaks` |
 | **Paragraph** | Blank line | `<p>` | `<p>` |
-| **Highlight (closed)** | `==文字==` | ❌ | ✅ `<mark>` via `remark-highlight-mark` |
-| **Highlight (open)** | `==文字` (无结尾) | ❌ | ✅ 自动高亮到换行 |
 
 **Not supported** (Obsidian syntaxes that won't work here):
 
@@ -106,7 +89,6 @@ title: "Game Name"
 href: "https://example.com"
 summary: "short description"
 cover: "/images/games/cover.png"
-featured: false
 date: 2026-03-16
 ```
 
@@ -114,5 +96,4 @@ date: 2026-03-16
 
 以下语法移植自 Obsidian，写文章时可以直接使用：
 
-- **高亮** — `==文字==` 或行首 `==文字`（无结尾自动高亮到换行）
 - **单换行折行** — 直接换行即可，不需要行尾空格

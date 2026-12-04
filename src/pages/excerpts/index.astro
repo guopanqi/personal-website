@@ -1,29 +1,11 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { withBase } from '../../lib/base';
+import CategoryLayout from '../../layouts/CategoryLayout.astro';
+import PostList from '../../components/PostList.astro';
 import { getPostsBySection } from '../../lib/posts';
 
-const excerpts = await getPostsBySection('摘录');
+const posts = await getPostsBySection('摘录');
 ---
 
-<BaseLayout title="摘录">
-
-  <ul class="post-list">
-    {
-      excerpts.map((excerpt) => (
-        <li>
-          <div class="post-line">
-            <a href={withBase(`/excerpts/${excerpt.path}`)} class="post-title">
-              {excerpt.title}
-            </a>
-            {excerpt.featured && (
-              <div class="post-meta-row">
-                <strong>Featured</strong>
-              </div>
-            )}
-          </div>
-        </li>
-      ))
-    }
-  </ul>
-</BaseLayout>
+<CategoryLayout title="摘录" english="EXCERPTS">
+  <PostList posts={posts} section="excerpts" />
+</CategoryLayout>

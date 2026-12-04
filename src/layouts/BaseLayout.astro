@@ -9,113 +9,44 @@ interface Props {
 
 const { title } = Astro.props;
 const pathname = stripBase(Astro.url.pathname);
-const baseUrl = import.meta.env.BASE_URL || '/';
+const segments = pathname.split('/').filter(Boolean);
+const currentSection = segments[0] ?? '';
 
 const nav = [
-  { href: '/', match: '/', label: 'Home' },
-  { href: 'writing', match: '/writing', label: '散文' },
-  { href: 'excerpts', match: '/excerpts', label: '摘录' },
-  { href: 'games', match: '/games', label: 'Games' }
+  { path: '', label: '首页' },
+  { path: 'writing', label: '散文' },
+  { path: 'excerpts', label: '摘录' },
+  { path: 'games', label: '游戏' }
 ];
-
-const isActive = (match: string) =>
-  match === '/' ? pathname === '/' : pathname.startsWith(match);
 ---
 
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <script is:inline define:vars={{ isHome: pathname === '/' }}>
-      // Play on the first visit in this tab, and every time Home is loaded.
-      // Other internal pages keep the completed artwork after that first visit.
-      const key = 'papergrid-sketch-intro-v2';
-      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let firstVisit = false;
-      try {
-        firstVisit = sessionStorage.getItem(key) !== 'seen';
-        sessionStorage.setItem(key, 'seen');
-      } catch {
-        // Storage may be unavailable; Home still animates independently.
-      }
-      if (!reduceMotion && (isHome || firstVisit)) {
-        document.documentElement.classList.add('sketch-intro');
-      }
-    </script>
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    <title>{title} · papergrid</title>
   </head>
   <body>
     <SketchMargins placement="header" />
     <div class="page-shell">
       <header class="site-header">
         <a class="site-title" href={withBase('/')}>papergrid</a>
-        <nav aria-label="Primary" class="top-nav">
-          {
-            nav.map((item) => (
-              <a
-                href={withBase(item.href)}
-                class:list={{ active: isActive(item.match) }}
-              >
-                {item.label}
-              </a>
-            ))
-          }
+        <nav class="top-nav" aria-label="主导航">
+          {nav.map(({ path, label }) => (
+            <a
+              href={withBase(path ? `/${path}/` : '/')}
+              class:list={{ active: currentSection === path }}
+              aria-current={currentSection === path ? (segments.length > 1 ? 'location' : 'page') : undefined}
+            >{label}</a>
+          ))}
         </nav>
       </header>
-
-      <main>
+      <main class="paper-sheet">
         <slot />
       </main>
     </div>
     <SketchMargins placement="footer" />
-
-    <script is:inline define:vars={{ baseUrl }}>
-      const normalizeBase = (base) => {
-        if (!base) return '/';
-        return base.endsWith('/') ? base : `${base}/`;
-      };
-
-      const siteBase = normalizeBase(baseUrl);
-      const origin = window.location.origin;
-
-      const addBase = (urlPath) => {
-        if (!urlPath.startsWith('/')) return urlPath;
-        if (urlPath.startsWith('//')) return urlPath;
-        if (siteBase !== '/' && urlPath.startsWith(siteBase)) return urlPath;
-        const tail = urlPath.replace(/^\/+/, '');
-        return `${siteBase}${tail}`;
-      };
-
-      document.querySelectorAll('a[href^="/"]').forEach((a) => {
-        const href = a.getAttribute('href');
-        if (!href || href.startsWith('//')) return;
-        a.setAttribute('href', addBase(href));
-      });
-
-      document.querySelectorAll('img[src^="/"]').forEach((img) => {
-        const src = img.getAttribute('src');
-        if (!src || src.startsWith('//')) return;
-        img.setAttribute('src', addBase(src));
-      });
-
-      document.querySelectorAll('a[href]').forEach((a) => {
-        const href = a.getAttribute('href');
-        if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) {
-          return;
-        }
-
-        try {
-          const url = new URL(href, window.location.href);
-          if (url.origin !== origin) {
-            a.classList.add('external-link');
-            if (!a.hasAttribute('target')) a.setAttribute('target', '_blank');
-            a.setAttribute('rel', 'noopener noreferrer');
-          }
-        } catch {
-          // Ignore invalid URLs.
-        }
-      });
-
-    </script>
   </body>
 </html>

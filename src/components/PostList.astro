@@ -1,0 +1,26 @@
+---
+import { withBase } from '../lib/base';
+import { formatMonth } from '../lib/date';
+import type { SitePost } from '../lib/posts';
+
+interface Props {
+  posts: SitePost[];
+  section: 'writing' | 'excerpts';
+}
+
+const { posts, section } = Astro.props;
+---
+
+<ul class="paper-entries">
+  {posts.map((post) => (
+    <li>
+      <a class="entry-row" href={withBase(`/${section}/${post.path}/`)}>
+        <span class="entry-title-wrap">
+          <strong class="entry-title">{post.title}</strong>
+          {post.summary && <span class="entry-note">· {post.summary}</span>}
+        </span>
+        <time class="entry-date" datetime={formatMonth(post.date)}>{formatMonth(post.date)}</time>
+      </a>
+    </li>
+  ))}
+</ul>
